@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Se usar estes dados ou este código, cite-os como abaixo."
+title: "Delegar o futuro: dados e código"
+type: dataset
+authors:
+  - family-names: "Barbosa Martins"
+    given-names: "João Pedro"
+    affiliation: "PESC/COPPE, Universidade Federal do Rio de Janeiro"
+date-released: 2026-12-26
+version: "0.1"
+repository-code: "https://github.com/joaopedro-bs/delegar-o-futuro-cps733"
+license:
+  - CC-BY-4.0
+  - MIT

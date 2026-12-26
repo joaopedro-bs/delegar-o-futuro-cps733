@@ -1,0 +1,124 @@
+# CPS733 — version 3: delegation of technological-foresight work to AI (Monitoring stage).
+# Supersedes version 2 ONLY in the four inclusion criteria: EVERY inclusion path now
+# requires an explicit link to technological foresight (prospecção tecnológica), and the
+# "AI only as object of study" path is closed (decision of the researcher, 2026-12-07,
+# after reading the blind CSVs for records #16, #43, #46 and #51, which @2 included and
+# the researcher excluded or sent to manual review). Exclusion criteria and
+# decision_policy are IDENTICAL to version 2. Versions 1 and 2 stay untouched.
+# Wording for AI-as-object (researcher's decision): "IA exclusivamente como objeto não
+# satisfaz o requisito; IA usada para prospectar a própria IA pode entrar."
+# "include" in screening means: referral to HUMAN full-text evaluation, NOT definitive
+# inclusion. Definitive inclusion requires human full-text confirmation (see scripts).
+# Protocol: Obsidian "02 - Mestrado/Disciplinas/CPS733 — Prospecção Tecnológica/
+# Plano_Levantamento_CPS733_v02.md". Do not edit in place: any change goes into a new
+# version. Pre-2020 works enter through the canonical track outside the pipeline.
+schema_version: 1
+id: cps733_delegacao
+version: 3
+title: "Delegating Technological Foresight: Human-AI Division of Labour Across Foresight Phases"
+research_question: >-
+  In which phases of technological foresight work is AI used, with what division of
+  labour between humans and AI and which human verification mechanisms, and is there
+  research on AI-supported anticipation of future skills and competences driven by or
+  linked to technological change, such as in corporate universities?
+publication_year_from: 2020
+publication_year_to: null
+inclusion_mode: any
+
+inclusion_criteria:
+  - id: ai_in_foresight
+    text: >-
+      The abstract reports using AI (machine learning, text mining, natural
+      language processing, large language models or AI agents) as a tool to perform
+      or support technological foresight: exploring technological futures,
+      scanning or monitoring emerging technologies, trends or weak signals, or
+      constructing alternative technological futures or scenarios in order to inform
+      strategic decisions. A quantified time horizon and a named foresight method
+      are not required, but the link to technological foresight must be explicit in
+      the abstract. AI that is only the object of study (its adoption, impacts,
+      ethics, governance, trust or exposure of jobs), with no use of AI as a tool
+      to anticipate futures, does not satisfy this criterion; AI used to anticipate
+      the future of AI itself (for example text mining to scan emerging AI
+      technologies) does. Purely numerical forecasting does not satisfy this
+      criterion, nor does operational planning or optimisation with no demonstrated
+      link to technological foresight. Generic mentions of "future", "scenarios",
+      "planning" or "skills/competences" are not enough. When the title and abstract
+      are insufficient to decide, do not guess: report low confidence so that the
+      record goes to manual review.
+  - id: delegation_division
+    text: >-
+      The abstract explicitly states which tasks of a technological foresight or
+      strategic technology anticipation process are performed by AI and which remain
+      with humans, or the level of human oversight in that process (for example
+      human-in-the-loop, human-on-the-loop or autonomous AI). Generic task
+      delegation outside technological foresight does not satisfy this criterion,
+      nor does a study of AI as the object of foresight with no AI performing part
+      of the foresight work.
+  - id: verification_mechanism
+    text: >-
+      The abstract describes how humans validate, audit, correct or compare with
+      expert judgement the outputs that AI produces in a technological foresight
+      process, such as technology scenarios, trend or signal reports, or Delphi
+      answers. Studies of AI explanation or trust outside technological foresight
+      do not satisfy this criterion.
+  - id: competence_foresight
+    text: >-
+      The abstract uses AI to anticipate future skills, competences, workforce or
+      learning needs of an organisation, sector or labour market, AND explicitly
+      links that anticipation to technological change or to a technological
+      foresight activity (for example skills forecasting driven by emerging
+      technologies, technology-oriented workforce scenarios or corporate university
+      planning informed by technology trends). Workforce planning, HR analytics or
+      skills mapping with no technological-foresight link does not satisfy this
+      criterion. Do not match it only because the study involves experts,
+      government, strategy or organisations; it requires an explicit focus on future
+      skills, competences or workforce needs together with the technological link.
+
+exclusion_criteria:
+  - id: no_ai_component
+    text: >-
+      The abstract describes no AI, machine-learning, text-mining or language-model
+      component at all in the method, system or practice that is studied. Match
+      this only when AI is absent; use outside_foresight for AI studies on other
+      topics.
+  - id: outside_foresight
+    text: >-
+      The abstract studies AI, but in a task that involves no anticipation of the
+      future: no foresight, scanning, scenarios, trend or skills anticipation, or
+      strategic planning (for example clinical decision support, code generation,
+      customer service or general human-AI trust experiments), including
+      operational planning or optimisation (supply chain, project management,
+      energy or transport operations) with no demonstrated link to exploring
+      futures or informing strategic decisions.
+  - id: forecasting_only_numeric
+    text: >-
+      The abstract is purely quantitative time-series or demand forecasting of a
+      variable (for example load, sales, prices or traffic) with no scenario,
+      scanning, expert-judgement or strategic-decision component.
+  - id: no_study
+    text: >-
+      The item is an editorial, call for papers, book review, news item or short
+      commentary with no studied case, method, experiment, dataset, framework or
+      literature review.
+
+axes:
+  - id: ai_in_foresight
+    label: "AI in Technological Foresight"
+    description: "AI, text mining and LLMs across technological foresight phases and methods."
+    storage_axis: future_of_work
+  - id: delegation_division
+    label: "Delegation and Division of Labour"
+    description: "Which technological foresight tasks are delegated to AI, at which level of human oversight."
+    storage_axis: ai_governance
+  - id: verification_mechanism
+    label: "Verification"
+    description: "Human validation, audit and correction of AI-generated foresight outputs."
+    storage_axis: ai_governance
+  - id: competence_foresight
+    label: "Competence Foresight"
+    description: "AI-supported anticipation of future skills and workforce needs linked to technological change; corporate universities."
+    storage_axis: corporate_university
+
+decision_policy:
+  min_abstract_chars: 80
+  manual_review_below_confidence: 0.72

@@ -1,0 +1,444 @@
+{
+ "F1": {
+  "n": 72,
+  "mediana": 5.0,
+  "q1": 4.0,
+  "q3": 5.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 4,
+   "3": 3,
+   "4": 31,
+   "5": 62
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P8_gpt_dur",
+    "nota": 4,
+    "texto": "Reconsidero a distinção entre sugerir alternativas e definir o enquadramento. Aceito o nível 1 se a equipe formular e registrar escopo, horizonte e critérios, decidindo item a item sobre as sugestões da IA. A revisão por pessoas com perspectivas distintas é indispensável: a IA não verifica os pontos cegos do próprio enquadramento."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P7_gem_int",
+    "nota": 5,
+    "texto": "O erro de omissão no enquadramento contamina toda a cadeia e é invisível a auditorias amostrais posteriores. O nível 1 equilibra bem ganho e controle: aproveita a IA para ampliar repertório e desafiar pontos cegos, mas exige definição, revisão plural e registro formal do escopo por humanos."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P2_gem_int",
+    "nota": 5,
+    "texto": "Um erro de enquadramento contamina todo o desenho futuro das trilhas de aprendizagem. Usar a IA no nível 1 como parceira de brainstorming amplia o repertório e evita pontos cegos da equipe da UC, mas a decisão sobre escopo e relevância precisa ser humana e alinhada à liderança."
+   }
+  ]
+ },
+ "F2": {
+  "n": 72,
+  "mediana": 5.0,
+  "q1": 4.0,
+  "q3": 5.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 26,
+   "5": 74
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P1_gem_mal",
+    "nota": 4,
+    "texto": "Ajusto para concordar. Eu via excesso de burocracia nas exigências de validação para uma etapa operacional, mas a distinção do painel entre auditar excluídos e garantir cobertura da busca mostra que o nível 2 equilibra bem ganho de escala e segurança."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P3_gem_int",
+    "nota": 5,
+    "texto": "É onde o ganho de escala da IA mais compensa e o risco é bem controlável. Com critérios claros, amostra rotulada para medir precisão/recall e auditoria periódica dos excluídos e da cobertura da busca, o nível 2 é altamente seguro. Nível 3 cabe perfeitamente na deduplicação mecânica."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P5_gpt_int",
+    "nota": 5,
+    "texto": "Aceito nível 2 após medir precisão e recall por tipo de fonte. Auditar os excluídos testa a triagem, mas a cobertura da busca exige uma referência independente. Nível 3 só para rotinas reversíveis com conferência automática integral, como deduplicação por DOI sem descarte definitivo."
+   }
+  ]
+ },
+ "F3": {
+  "n": 72,
+  "mediana": 5.0,
+  "q1": 4.0,
+  "q3": 5.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 0,
+   "3": 8,
+   "4": 33,
+   "5": 58
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P4_gem_int",
+    "nota": 4,
+    "texto": "Sinais fracos carecem de referência prévia e testes retrospectivos oferecem apenas indícios, exigindo julgamento especializado e triangulação no nível 1. Mantenho 4 porque, em varreduras amplas, algum filtro algorítmico prévio é inevitável para viabilizar a atenção humana, exigindo calibrar com cuidado a sensibilidade dessa pré-seleção."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P6_gpt_dur",
+    "nota": 5,
+    "texto": "A IA pode levantar candidatos, mas especialistas devem avaliar novidade e relevância, cruzando fontes e métodos. Um teste retrospectivo mostra se o método teria captado sinais já conhecidos; não demonstra que ele reconhecerá sinais inéditos, nem revela os que continuamos deixando passar."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P3_gpt_int",
+    "nota": 5,
+    "texto": "A IA amplia o volume de candidatos examinados, mas recuperar retrospectivamente sinais conhecidos não demonstra que ela detectará novidades fora das categorias atuais. Manteria o nível 1, com especialistas examinando os candidatos e cruzando métodos e fontes para reduzir pontos cegos."
+   }
+  ]
+ },
+ "F4": {
+  "n": 72,
+  "mediana": 4.0,
+  "q1": 3.0,
+  "q3": 4.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 19,
+   "3": 12,
+   "4": 60,
+   "5": 8
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P2_cla_dur",
+    "nota": 3,
+    "texto": "A extração rastreável pode chegar ao nível 2 se rastreabilidade e comparação com estrutura humana forem demonstradas. Ontologias e vínculos entre tecnologia e competência não têm gabarito único, e o erro típico é a omissão. Sem essa demonstração, fico em 1, e consenso entre modelos não é verificação."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P7_gpt_int",
+    "nota": 4,
+    "texto": "Aceito nível 2 para extrações e agrupamentos rastreáveis, com comparação a uma estrutura produzida por humanos. A fonte pode sustentar uma relação sem validar a ontologia nem revelar vínculos omitidos. Mudanças na ontologia e vínculos inferidos que possam alterar prioridades exigem revisão humana item a item; consenso entre modelos não substitui essa revisão."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P5_gem_int",
+    "nota": 4,
+    "texto": "Ajusto para 4. O nível 2 funciona muito bem para extração de entidades e relações com evidência rastreável no texto. Porém, criar ontologias ou inferir vínculos inéditos entre tecnologias e competências não tem gabarito único na fonte, exigindo validação humana mais próxima quando o impacto for alto."
+   }
+  ]
+ },
+ "F5": {
+  "n": 72,
+  "mediana": 5.0,
+  "q1": 4.75,
+  "q3": 5.0,
+  "iqr": 0.25,
+  "dist_pct": {
+   "1": 0,
+   "2": 10,
+   "3": 1,
+   "4": 14,
+   "5": 75
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P1_cla_dur",
+    "nota": 5,
+    "texto": "Mantenho. O significado para a organização depende de estratégia, cultura e capacidade instalada ausentes dos dados, e a separação entre tendência e ruído não tem gabarito. Nível 1 vale só se a contestação humana for prática real, não aceitação da leitura plausível."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P1_cla_int",
+    "nota": 5,
+    "texto": "O significado para a organização depende de estratégia, cultura e capacidade instalada que os dados não trazem, e a separação entre tendência e ruído não tem gabarito. Nível 1 é coerente. Subo a nota porque o risco real é aceitar por pressa a leitura plausível, então a contestação humana precisa ser prática efetiva."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P5_gpt_mal",
+    "nota": 5,
+    "texto": "A IA pode propor leituras úteis, mas separar tendência de ruído para aquela organização exige conhecer sua estratégia e sua capacidade instalada. No nível 1, eu pediria que os responsáveis registrem uma interpretação alternativa antes de aceitar a leitura sugerida, para que a contestação não vire mera formalidade."
+   }
+  ]
+ },
+ "F6": {
+  "n": 72,
+  "mediana": 4.0,
+  "q1": 4.0,
+  "q3": 4.0,
+  "iqr": 0.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 3,
+   "3": 10,
+   "4": 74,
+   "5": 14
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P6_cla_dur",
+    "nota": 4,
+    "texto": "Nível 1 é correto: a fluência mascara implausibilidades e não há futuro de referência. Mas não aceito sem evidência a checagem de consistência em nível 2. Fora de regras formais estritas, LLMs julgando consistência semântica são instáveis. Só automatizo o que for formalizável e demonstradamente estável."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P5_cla_mal",
+    "nota": 4,
+    "texto": "Mudo para 4. O argumento de separar a exploração, com banco interno de cenários em nível 2, dos cenários que entram no planejamento, em nível 1, é bom. Sem referência de futuro e com texto fluente, o teto 1 vale para o uso decisório. Reservas: checagem semântica por LLM é instável."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P2_gem_int",
+    "nota": 4,
+    "texto": "Reduzi para 4 refletindo sobre os argumentos do painel: se quisermos gerar um banco amplo exploratório, o nível 2 seria útil na largada, aplicando o nível 1 apenas nos cenários finalistas. Além disso, concordo com a ressalva de que automatizar checagem de consistência semântica (nível 2) ainda é instável."
+   }
+  ]
+ },
+ "F7": {
+  "n": 72,
+  "mediana": 4.0,
+  "q1": 4.0,
+  "q3": 5.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 11,
+   "3": 0,
+   "4": 44,
+   "5": 44
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P8_gem_int",
+    "nota": 4,
+    "texto": "Mantenho concordância com o teto no nível 1, mas reduzo a nota pelo alerta pertinente do painel: incluir a IA pontuando no Delphi gera risco real de ancoragem sem calibração probabilística. O ganho seguro está em usá-la para organizar argumentos divergentes e simular sensibilidade de pesos, deixando a atribuição de notas exclusivamente aos especialistas."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P3_gem_mal",
+    "nota": 4,
+    "texto": "Reconsiderei a partir do argumento sobre ancoragem e falta de calibração probabilística dos LLMs. Usar a IA para simular pesos, sensibilidade de rankings e organizar argumentos pró e contra já entrega ótimo ganho operacional dentro do nível 1, preservando o julgamento humano sobre prioridades."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P2_gem_int",
+    "nota": 5,
+    "texto": "O nível 1 equilibra bem agilidade analítica e responsabilidade: a IA simula pesos e organiza argumentos, enquanto especialistas humanos julgam a relevância estratégica das competências. Cabe cuidar do desenho do painel para que notas geradas pela IA não ancorem indevidamente a percepção dos gestores."
+   }
+  ]
+ },
+ "F8": {
+  "n": 72,
+  "mediana": 5.0,
+  "q1": 4.0,
+  "q3": 5.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 4,
+   "3": 7,
+   "4": 24,
+   "5": 65
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P8_gpt_mal",
+    "nota": 4,
+    "texto": "A escolha do futuro preferível e das competências prioritárias deve ficar no nível 0, com justificativa e responsáveis identificados. Minha ressalva é que a fase também inclui a implementação: depois de fixadas as prioridades, a IA pode sugerir opções de execução no nível 1, sem transferir a decisão."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P2_gpt_dur",
+    "nota": 5,
+    "texto": "Escolher o futuro preferível e as competências prioritárias é uma decisão normativa, com consequências para pessoas e recursos. A IA pode organizar evidências e redigir opções de implementação como insumo. A escolha, a justificativa e a prestação de contas devem ficar com responsáveis humanos identificados."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P1_cla_mal",
+    "nota": 5,
+    "texto": "A escolha do futuro preferível e das competências envolve valores, recursos e consequências para pessoas, e exige responsável identificado. A IA entra como insumo redigido. A decisão e a prestação de contas permanecem humanas."
+   }
+  ]
+ },
+ "F9": {
+  "n": 72,
+  "mediana": 4.0,
+  "q1": 4.0,
+  "q3": 4.0,
+  "iqr": 0.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 12,
+   "3": 4,
+   "4": 72,
+   "5": 11
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P2_gpt_mal",
+    "nota": 4,
+    "texto": "O nível 2 poupa tempo na produção de painéis e relatórios rotineiros. A ressalva é que um relatório pode citar corretamente as fontes e ainda distorcer a decisão pela ênfase ou pela omissão de ressalvas. Para materiais que orientam decisões, eu exigiria revisão humana explícita desses pontos."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P2_gpt_int",
+    "nota": 4,
+    "texto": "Mantenho o nível 2 para painéis e registros de rotina. A ressalva do painel sobre ênfase e omissão mudou minha avaliação: um relatório pode citar corretamente as fontes e ainda distorcer o que foi decidido. Para documentos que orientam orçamento ou oferta de trilhas, exigiria revisão integral."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P4_cla_dur",
+    "nota": 4,
+    "texto": "O nível 2 é defensável, porque a fidelidade às decisões e às fontes é conferível. Mas ênfases e omissões moldam a leitura. Para documentos que chegam a decisores, a conferência deve ser densa, não só por amostra, e as afirmações devem ser rastreáveis. Painéis e relatórios operacionais podem seguir por exceção."
+   }
+  ]
+ },
+ "C1": {
+  "n": 72,
+  "mediana": 3.0,
+  "q1": 2.0,
+  "q3": 3.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 36,
+   "3": 53,
+   "4": 11,
+   "5": 0
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P8_gem_dur",
+    "nota": 2,
+    "texto": "Pouco plausível até 2035 porque o eixo pressupõe capacidade agêntica tecnologicamente baixa. O volume atual de investimento comercial torna improvável a estagnação técnica em meros assistentes de busca e redação; mesmo que órgãos públicos cautelosos restrinjam a adoção por falta de verificação, a capacidade disponível no mercado será alta."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P7_cla_int",
+    "nota": 3,
+    "texto": "É extrapolação do presente e plausível como trajetória de transição ou de organizações cautelosas. Capacidade agêntica baixa até 2035 é menos provável diante do ritmo de investimento. Verificação imatura sustenta o equilíbrio em parte dos casos, mas não como cenário dominante."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P1_gpt_int",
+    "nota": 3,
+    "texto": "Revendo o eixo, eu havia dado mais peso à cautela na adoção do que à capacidade disponível. É plausível que muitas empresas ainda usem assistentes em 2035; isso não significa que só tenham acesso a agentes de baixa capacidade. Vejo o cenário mais como transição ou realidade localizada."
+   }
+  ]
+ },
+ "C2": {
+  "n": 72,
+  "mediana": 2.0,
+  "q1": 2.0,
+  "q3": 3.0,
+  "iqr": 1.0,
+  "dist_pct": {
+   "1": 12,
+   "2": 53,
+   "3": 35,
+   "4": 0,
+   "5": 0
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P3_gem_int",
+    "nota": 2,
+    "texto": "Continua pouco plausível como tendência geral até 2035. O capital e a competição comercial empurram a capacidade agêntica muito mais rápido do que a governança institucional desenvolve padrões de auditoria. Fora de nichos fortemente regulados, é improvável vermos a infraestrutura de verificação amadurecer antes da própria autonomia tecnológica."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P6_cla_int",
+    "nota": 2,
+    "texto": "Pouco plausível como quadro geral: a capacidade agêntica é puxada por investimento comercial forte, e a verificação raramente amadurece antes. Pode ocorrer em nichos regulados, onde a cautela organizacional freia a delegação."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P4_gpt_dur",
+    "nota": 3,
+    "texto": "Exigências institucionais podem amadurecer referências e protocolos antes que agentes consigam executar fluxos longos de forma confiável. Vejo plausibilidade sobretudo em setores regulados. Para distinguir C2 de C1, seria preciso demonstrar, em vários ciclos, que a verificação já sustenta mais delegação do que os agentes conseguem executar."
+   }
+  ]
+ },
+ "C3": {
+  "n": 72,
+  "mediana": 4.0,
+  "q1": 4.0,
+  "q3": 4.0,
+  "iqr": 0.0,
+  "dist_pct": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 79,
+   "5": 21
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P6_cla_mal",
+    "nota": 4,
+    "texto": "Plausível: a oferta de agentes e a pressão por produtividade tendem a superar a maturidade de verificação, e as áreas adotam ferramentas com ganho claro de velocidade e ajustam a governança depois. É o cenário a prevenir."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P7_gem_mal",
+    "nota": 4,
+    "texto": "Muito plausível na prática corporativa. Quando novas ferramentas agênticas entregam ganhos expressivos de velocidade e eficiência, empresas tendem a adotá-las rapidamente mesmo com evidências parciais, construindo os controles de governança e auditoria com o carro em movimento."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P5_gem_mal",
+    "nota": 4,
+    "texto": "Muito plausível. Vejo isso todo dia implantando sistemas: quando um fluxo agêntico entrega velocidade e reduz custo operacional, as áreas de negócio adotam rápido e deixam para construir a governança e a auditoria depois, com o carro andando."
+   }
+  ]
+ },
+ "C4": {
+  "n": 72,
+  "mediana": 4.0,
+  "q1": 3.75,
+  "q3": 4.0,
+  "iqr": 0.25,
+  "dist_pct": {
+   "1": 0,
+   "2": 0,
+   "3": 25,
+   "4": 75,
+   "5": 0
+  },
+  "justificativas": [
+   {
+    "percentil": 25,
+    "painelista": "P7_gem_int",
+    "nota": 4,
+    "texto": "Plausível até 2035, sobretudo em organizações maduras e setores regulados. Incidentes com agentes autônomos e pressões regulatórias devem impulsionar padrões técnicos de rastreabilidade, proveniência e auditoria contínua, viabilizando delegação segura em tarefas verificáveis enquanto escolhas estratégicas e normativas permanecem sob controle humano."
+   },
+   {
+    "percentil": 50,
+    "painelista": "P6_gpt_dur",
+    "nota": 4,
+    "texto": "É bastante plausível em organizações que consigam demonstrar, em ciclos repetidos, a qualidade das referências, da rastreabilidade e das auditorias. Isso permite delegar subtarefas verificáveis e automatizar integralmente apenas as mecânicas, reversíveis e totalmente conferíveis. Proveniência melhor não substitui o julgamento humano na interpretação, na priorização ou na decisão."
+   },
+   {
+    "percentil": 75,
+    "painelista": "P7_gpt_int",
+    "nota": 4,
+    "texto": "É plausível em organizações que consigam demonstrar cobertura, rastreabilidade e auditoria em ciclos reais. Automatizar integralmente subtarefas verificáveis não exige resolver a incerteza das demais fases. A fronteira é justamente manter a interpretação, a priorização e a decisão sob responsabilidade humana."
+   }
+  ]
+ }
+}

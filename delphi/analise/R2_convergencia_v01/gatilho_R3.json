@@ -1,0 +1,13 @@
+{
+ "itens_sem_consenso_r2": [
+  "F4",
+  "C1",
+  "C2"
+ ],
+ "pct_painelistas_com_alguma_mudanca": 98.6,
+ "pct_painelistas_que_mudaram_em_cada_item_sem_consenso": {
+  "C1": 45.8,
+  "C2": 23.6,
+  "F4": 15.3
+ }
+}

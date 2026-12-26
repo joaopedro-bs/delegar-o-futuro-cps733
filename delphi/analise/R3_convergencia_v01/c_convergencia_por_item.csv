@@ -1,0 +1,14 @@
+item,n_R2,med_R2,iqr_R2,p45_R2,status70_R2,status75_R2,status80_R2,n_R3,med_R3,iqr_R3,p45_R3,status70_R3,status75_R3,status80_R3,pct_mudou,pct_direcao_mediana
+F1,72,5.0,1.0,0.9305555555555556,consenso_concorda,consenso_concorda,consenso_concorda,72,5.0,0.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,20.833333333333336,20.833333333333336
+F2,72,5.0,1.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,72,5.0,0.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,9.722222222222223,9.722222222222223
+F3,72,5.0,1.0,0.9166666666666666,consenso_concorda,consenso_concorda,consenso_concorda,72,5.0,1.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,13.88888888888889,9.722222222222223
+F4,72,4.0,1.0,0.6805555555555556,sem_consenso,sem_consenso,sem_consenso,72,4.0,1.0,0.7222222222222222,consenso_concorda,sem_consenso,sem_consenso,13.88888888888889,13.88888888888889
+F5,72,5.0,0.25,0.8888888888888888,consenso_concorda,consenso_concorda,consenso_concorda,72,5.0,0.0,0.9583333333333334,consenso_concorda,consenso_concorda,consenso_concorda,15.277777777777779,15.277777777777779
+F6,72,4.0,0.0,0.875,consenso_concorda,consenso_concorda,consenso_concorda,72,4.0,0.0,0.9583333333333334,consenso_concorda,consenso_concorda,consenso_concorda,25.0,22.22222222222222
+F7,72,4.0,1.0,0.8888888888888888,consenso_concorda,consenso_concorda,consenso_concorda,72,4.0,0.0,0.8888888888888888,consenso_concorda,consenso_concorda,consenso_concorda,43.05555555555556,43.05555555555556
+F8,72,5.0,1.0,0.8888888888888888,consenso_concorda,consenso_concorda,consenso_concorda,72,5.0,0.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,27.77777777777778,27.77777777777778
+F9,72,4.0,0.0,0.8333333333333334,consenso_concorda,consenso_concorda,consenso_concorda,72,4.0,0.0,0.8472222222222222,consenso_concorda,consenso_concorda,consenso_concorda,18.055555555555554,18.055555555555554
+C1,72,3.0,1.0,0.1111111111111111,sem_consenso,sem_consenso,sem_consenso,72,2.0,1.0,0.0,sem_consenso,sem_consenso,sem_consenso,26.38888888888889,11.11111111111111
+C2,72,2.0,1.0,0.0,sem_consenso,sem_consenso,sem_consenso,72,2.0,0.0,0.0,consenso_discorda,consenso_discorda,consenso_discorda,27.77777777777778,27.77777777777778
+C3,72,4.0,0.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,72,4.0,0.0,1.0,consenso_concorda,consenso_concorda,consenso_concorda,4.166666666666666,2.7777777777777777
+C4,72,4.0,0.25,0.75,consenso_concorda,consenso_concorda,sem_consenso,72,4.0,0.0,0.8055555555555556,consenso_concorda,consenso_concorda,consenso_concorda,5.555555555555555,5.555555555555555

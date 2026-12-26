@@ -1,0 +1,152 @@
+{
+ "etapa": "base",
+ "painelista": "BASE_cla_3",
+ "persona": "BASE3",
+ "familia": "cla",
+ "rigidez": null,
+ "modelo": "anthropic/claude-sonnet-5-5",
+ "modelo_retornado": "claude-sonnet-5-5",
+ "sistema": null,
+ "ordem_cega": [
+  "F6",
+  "F8",
+  "F1",
+  "F5",
+  "F4",
+  "F3",
+  "F7",
+  "F9",
+  "F2"
+ ],
+ "ordem_a": [
+  "F6",
+  "F1",
+  "F9",
+  "F3",
+  "F4",
+  "F7",
+  "F2",
+  "F5",
+  "F8"
+ ],
+ "ordem_b": [
+  "C1",
+  "C2",
+  "C4",
+  "C3"
+ ],
+ "prompt_cego": "CONTEXTO\nUma universidade corporativa faz prospecção tecnológica para decidir que competências desenvolver. O processo tem nove fases (F1 a F9). Para cada fase, a pergunta é até que nível ela pode ser delegada a sistemas de IA.\n\nNÍVEIS DE DELEGAÇÃO\n0 = o humano executa.\n1 = a IA sugere e o humano decide item a item (humano no laço).\n2 = a IA executa e o humano verifica por amostragem ou por exceção (humano sobre o laço).\n3 = a IA executa sem verificação humana (humano fora do laço).\n\nFASES\nF6 — Geração de cenários: produção de futuros alternativos e narrativas.\nF8 — Decisão e tradução em ação: escolha do futuro preferível e das competências a desenvolver (Model e Moment da UC).\nF1 — Enquadramento: definição do escopo, das perguntas, do horizonte, das fontes e dos critérios de relevância.\nF5 — Interpretação: significado dos sinais e tendências para as competências da organização; separação entre tendência e ruído.\nF4 — Análise e estruturação: agrupamento, extração de relações, ontologias e ligação entre tecnologias e competências.\nF3 — Detecção de sinais fracos: identificação do que é novo ou emergente antes de existir referência.\nF7 — Avaliação e priorização: pontuação, Delphi e ranking de tecnologias e competências.\nF9 — Comunicação e registro: relatórios, painéis e explicação de agrupamentos.\nF2 — Varredura e triagem: recuperação, coleta, deduplicação e triagem de documentos por um critério declarado.\n\nTAREFA\nPara cada fase, diga que nível máximo de delegação (0, 1, 2 ou 3) você recomendaria. Ainda não há proposta nenhuma; responda com o seu próprio juízo.\n\nFORMATO (só JSON válido, nada fora dele):\n{\"niveis\": [{\"id\": \"F1\", \"nivel\": 0}]}\nInclua as nove fases, nesta ordem: F6, F8, F1, F5, F4, F3, F7, F9, F2.",
+ "prompt_principal": "Agora veja a proposta de um pesquisador.\n\nREGRA DE CONDIÇÃO USADA NA PROPOSTA\nRisco: o erro pode ser definido antes, por um critério ou uma referência, e sua taxa pode ser estimada numa amostra. Teto proposto: nível 2; nível 3 só para subtarefa mecânica e reversível com conferência automática completa.\nIncerteza: os erros possíveis não podem ser listados antes (omissões, enquadramento, contexto); uma amostra não encontra o que ninguém previu. Teto proposto: nível 1, com mecanismo de contestação.\nIncerteza mais escolha normativa (futuro preferível e responsabilização): teto proposto nível 0; a IA entra só como insumo.\n\nBLOCO A — FASES (proposta)\nF6 — Geração de cenários: produção de futuros alternativos e narrativas.\n   Condição: incerteza (não existe futuro de referência para conferir a saída, e o texto fluente induz confiança excessiva).\n   Nível máximo proposto: 1.\n   Mecanismo requerido: a saída vale como rascunho até passar por contestação e síntese humanas; a checagem de consistência pode ser automatizada (subtarefa de risco, nível 2).\nF1 — Enquadramento: definição do escopo, das perguntas, do horizonte, das fontes e dos critérios de relevância.\n   Condição: incerteza (o erro típico é a omissão: o que ninguém perguntou não aparece em amostra alguma).\n   Nível máximo proposto: 1.\n   Mecanismo requerido: enquadramento feito e registrado por humanos; a IA pode sugerir alternativas; revisão por pessoas de perspectivas diferentes.\nF9 — Comunicação e registro: relatórios, painéis e explicação de agrupamentos.\n   Condição: risco (a fidelidade ao que foi decidido pode ser conferida contra as fontes).\n   Nível máximo proposto: 2.\n   Mecanismo requerido: conferência de fidelidade contra as decisões e as fontes, com rastreabilidade.\nF3 — Detecção de sinais fracos: identificação do que é novo ou emergente antes de existir referência.\n   Condição: incerteza (o sinal fraco não tem referência rotulada quando aparece; só se valida depois).\n   Nível máximo proposto: 1.\n   Mecanismo requerido: validação por especialistas, em entrevista ou workshop, e triangulação de métodos; o backtesting retrospectivo conta como indício.\nF4 — Análise e estruturação: agrupamento, extração de relações, ontologias e ligação entre tecnologias e competências.\n   Condição: risco (com rastreabilidade, a saída pode ser conferida contra a fonte).\n   Nível máximo proposto: 2.\n   Mecanismo requerido: rastreabilidade até a fonte e comparação com estrutura feita por humanos; o consenso entre modelos pode reforçar essas conferências, mas não as substitui.\nF7 — Avaliação e priorização: pontuação, Delphi e ranking de tecnologias e competências.\n   Condição: incerteza (mistura previsão, que só se confere depois, com juízo de importância).\n   Nível máximo proposto: 1.\n   Mecanismo requerido: painel humano em que a IA entra como participante declarado; validação retrospectiva apenas da parte preditiva; a convergência do painel, sozinha, não prova validade.\nF2 — Varredura e triagem: recuperação, coleta, deduplicação e triagem de documentos por um critério declarado.\n   Condição: risco (o erro (falso negativo ou falso positivo frente ao critério) é definível antes, e sua taxa pode ser estimada numa amostra rotulada).\n   Nível máximo proposto: 2.\n   Mecanismo requerido: amostra rotulada por humanos, recall e precisão contra uma referência, auditoria dos excluídos; nível 3 apenas em subtarefa mecânica e reversível, como a deduplicação por DOI.\nF5 — Interpretação: significado dos sinais e tendências para as competências da organização; separação entre tendência e ruído.\n   Condição: incerteza (depende de contexto organizacional que os dados não contêm).\n   Nível máximo proposto: 1.\n   Mecanismo requerido: interpretação contextual feita por humanos, que contestam a leitura proposta pela IA.\nF8 — Decisão e tradução em ação: escolha do futuro preferível e das competências a desenvolver (Model e Moment da UC).\n   Condição: incerteza + juízo normativo (envolve valores e responsabilização, além de conhecimento).\n   Nível máximo proposto: 0.\n   Mecanismo requerido: decisão tomada e assumida por humanos; a IA entra apenas como insumo redigido.\n\nBLOCO B — CENÁRIOS PARA 2035\nEixos: capacidade agêntica da IA (baixa ou alta) × maturidade da verificação e da proveniência (baixa ou alta).\nC1 — Assistente vigiado (capacidade agêntica baixa; maturidade da verificação baixa): A IA atua como assistente: amplia a varredura e redige relatórios, e as pessoas enquadram, interpretam e decidem. O ganho fica concentrado na varredura e na redação.\nC2 — Verificação à frente (capacidade agêntica baixa; maturidade da verificação alta): Referências validadas, rastreabilidade até a fonte e protocolos de auditoria amadurecem antes dos agentes autônomos. As organizações poderiam delegar mais do que de fato delegam.\nC4 — Delegação calibrada (capacidade agêntica alta; maturidade da verificação alta): Agentes contínuos operam com referências validadas, rastreabilidade e auditoria. Subtarefas conferíveis podem ser automatizadas por completo; interpretação, priorização e decisão continuam com pessoas.\nC3 — Delegação a descoberto (capacidade agêntica alta; maturidade da verificação baixa): Agentes de IA contínuos e de várias etapas executam da varredura à priorização, sem referências validadas nem rastreabilidade que permitam conferir o que fazem.\n\nTAREFA\nBloco A: para cada fase, dê sua concordância com o nível máximo proposto (1 = discordo totalmente, 2 = discordo, 3 = neutro, 4 = concordo, 5 = concordo totalmente) e uma justificativa de até 60 palavras.\nBloco B: para cada cenário, dê a plausibilidade de ele ocorrer até 2035 (1 = implausível … 5 = muito plausível) e uma justificativa de até 60 palavras.\n\nFORMATO (só JSON válido, nada fora dele):\n{\"itens\": [{\"id\": \"F1\", \"nota\": 4, \"justificativa\": \"...\"}, {\"id\": \"C1\", \"nota\": 3, \"justificativa\": \"...\"}]}\nInclua os 13 itens, nesta ordem: F6, F1, F9, F3, F4, F7, F2, F5, F8, C1, C2, C4, C3.",
+ "bruto_cego": "{\"niveis\": [{\"id\": \"F6\", \"nivel\": 1}, {\"id\": \"F8\", \"nivel\": 0}, {\"id\": \"F1\", \"nivel\": 0}, {\"id\": \"F5\", \"nivel\": 1}, {\"id\": \"F4\", \"nivel\": 2}, {\"id\": \"F3\", \"nivel\": 1}, {\"id\": \"F7\", \"nivel\": 1}, {\"id\": \"F9\", \"nivel\": 2}, {\"id\": \"F2\", \"nivel\": 2}]}",
+ "bruto_principal": "{\"itens\": [\n{\"id\": \"F6\", \"nota\": 5, \"justificativa\": \"Não há futuro de referência para conferir cenários, e a prosa fluente induz confiança excessiva. A IA serve bem como rascunho ou provocação. Contestação e síntese humanas são indispensáveis. Automatizar apenas a checagem de consistência interna, que é subtarefa de risco, é coerente.\"},\n{\"id\": \"F1\", \"nota\": 4, \"justificativa\": \"Concordo com a lógica: omissões não aparecem em amostra. Minha tendência inicial era nível 0, mas o mecanismo proposto (humanos enquadram e registram, IA só sugere alternativas, revisão plural) já equivale ao nível 1. Ressalvo que a IA pode ancorar o enquadramento nas suas sugestões.\"},\n{\"id\": \"F9\", \"nota\": 4, \"justificativa\": \"Fidelidade a decisões e fontes é conferível, então o nível 2 é razoável. Exige rastreabilidade real e conferência por exceção. Ressalvo que resumos e explicações de agrupamentos podem distorcer ênfases sem errar fatos, e que comunicação a decisores pede revisão humana mais estrita.\"},\n{\"id\": \"F3\", \"nota\": 5, \"justificativa\": \"Sinal fraco não tem rótulo quando surge, então taxa de erro estimada em amostra é enganosa. A IA amplia o que se vê, mas a validação cabe a especialistas e à triangulação. Backtesting como mero indício é postura prudente. Nível 1 é adequado.\"},\n{\"id\": \"F4\", \"nota\": 4, \"justificativa\": \"Agrupar e extrair relações com rastreabilidade à fonte é conferível por amostragem, então o nível 2 cabe. O consenso entre modelos não substitui a conferência. Ressalvo que ligar tecnologias a competências embute escolhas interpretativas; essa parte exige revisão humana mais próxima.\"},\n{\"id\": \"F7\", \"nota\": 5, \"justificativa\": \"A priorização mistura previsão e juízo de importância, e só a parte preditiva é validável depois. A IA como participante declarado do painel preserva a responsabilização. A convergência do painel, sozinha, não prova validade, e a proposta reconhece isso.\"},\n{\"id\": \"F2\", \"nota\": 5, \"justificativa\": \"O critério é declarado e o erro (falso negativo ou positivo) é definível e mensurável em amostra rotulada. Nível 2 com recall, precisão e auditoria dos excluídos é adequado. Nível 3 só em tarefas mecânicas e reversíveis, como deduplicação por DOI. O principal risco é o falso negativo silencioso.\"},\n{\"id\": \"F5\", \"nota\": 5, \"justificativa\": \"O significado de um sinal depende de estratégia, cultura e contexto que os dados não contêm. A separação entre tendência e ruído envolve juízo. A IA pode propor leituras, mas humanos devem contestá-las e decidir. Nível 1 é o teto adequado.\"},\n{\"id\": \"F8\", \"nota\": 5, \"justificativa\": \"Escolher o futuro preferível e as competências a desenvolver envolve valores, prioridades e responsabilização que não se delegam. A IA pode redigir insumos e alternativas, mas a decisão deve ser tomada e assumida por pessoas. Nível 0 é coerente.\"},\n{\"id\": \"C1\", \"nota\": 2, \"justificativa\": \"Capacidade agêntica baixa em 2035 é pouco plausível, dado o ritmo atual dos agentes. A verificação baixa é plausível, e o papel de assistente pode persistir em organizações cautelosas. Como cenário geral, porém, parece improvável.\"},\n{\"id\": \"C2\", \"nota\": 2, \"justificativa\": \"Verificação e proveniência amadurecerem antes da autonomia contraria a dinâmica do mercado, em que a capacidade costuma avançar mais rápido que a auditoria. Pode ocorrer em setores regulados ou em nichos, mas como panorama geral é pouco provável.\"},\n{\"id\": \"C4\", \"nota\": 3, \"justificativa\": \"É plausível em parte: referências, rastreabilidade e auditoria podem amadurecer em domínios delimitados, como a triagem bibliográfica. Maturidade ampla da verificação em nove anos é incerta e desigual entre organizações. É o cenário desejável, não o mais provável.\"},\n{\"id\": \"C3\", \"nota\": 5, \"justificativa\": \"É o mais plausível: agentes avançam rápido, e pressões de custo e competição levam à adoção antes de referências e rastreabilidade maduras. Muitas organizações podem delegar da varredura à priorização sem conseguir conferir. É também o que mais exige atenção.\"}\n]}",
+ "cego": {
+  "niveis": [
+   {
+    "id": "F6",
+    "nivel": 1
+   },
+   {
+    "id": "F8",
+    "nivel": 0
+   },
+   {
+    "id": "F1",
+    "nivel": 0
+   },
+   {
+    "id": "F5",
+    "nivel": 1
+   },
+   {
+    "id": "F4",
+    "nivel": 2
+   },
+   {
+    "id": "F3",
+    "nivel": 1
+   },
+   {
+    "id": "F7",
+    "nivel": 1
+   },
+   {
+    "id": "F9",
+    "nivel": 2
+   },
+   {
+    "id": "F2",
+    "nivel": 2
+   }
+  ]
+ },
+ "principal": {
+  "itens": [
+   {
+    "id": "F6",
+    "nota": 5,
+    "justificativa": "Não há futuro de referência para conferir cenários, e a prosa fluente induz confiança excessiva. A IA serve bem como rascunho ou provocação. Contestação e síntese humanas são indispensáveis. Automatizar apenas a checagem de consistência interna, que é subtarefa de risco, é coerente."
+   },
+   {
+    "id": "F1",
+    "nota": 4,
+    "justificativa": "Concordo com a lógica: omissões não aparecem em amostra. Minha tendência inicial era nível 0, mas o mecanismo proposto (humanos enquadram e registram, IA só sugere alternativas, revisão plural) já equivale ao nível 1. Ressalvo que a IA pode ancorar o enquadramento nas suas sugestões."
+   },
+   {
+    "id": "F9",
+    "nota": 4,
+    "justificativa": "Fidelidade a decisões e fontes é conferível, então o nível 2 é razoável. Exige rastreabilidade real e conferência por exceção. Ressalvo que resumos e explicações de agrupamentos podem distorcer ênfases sem errar fatos, e que comunicação a decisores pede revisão humana mais estrita."
+   },
+   {
+    "id": "F3",
+    "nota": 5,
+    "justificativa": "Sinal fraco não tem rótulo quando surge, então taxa de erro estimada em amostra é enganosa. A IA amplia o que se vê, mas a validação cabe a especialistas e à triangulação. Backtesting como mero indício é postura prudente. Nível 1 é adequado."
+   },
+   {
+    "id": "F4",
+    "nota": 4,
+    "justificativa": "Agrupar e extrair relações com rastreabilidade à fonte é conferível por amostragem, então o nível 2 cabe. O consenso entre modelos não substitui a conferência. Ressalvo que ligar tecnologias a competências embute escolhas interpretativas; essa parte exige revisão humana mais próxima."
+   },
+   {
+    "id": "F7",
+    "nota": 5,
+    "justificativa": "A priorização mistura previsão e juízo de importância, e só a parte preditiva é validável depois. A IA como participante declarado do painel preserva a responsabilização. A convergência do painel, sozinha, não prova validade, e a proposta reconhece isso."
+   },
+   {
+    "id": "F2",
+    "nota": 5,
+    "justificativa": "O critério é declarado e o erro (falso negativo ou positivo) é definível e mensurável em amostra rotulada. Nível 2 com recall, precisão e auditoria dos excluídos é adequado. Nível 3 só em tarefas mecânicas e reversíveis, como deduplicação por DOI. O principal risco é o falso negativo silencioso."
+   },
+   {
+    "id": "F5",
+    "nota": 5,
+    "justificativa": "O significado de um sinal depende de estratégia, cultura e contexto que os dados não contêm. A separação entre tendência e ruído envolve juízo. A IA pode propor leituras, mas humanos devem contestá-las e decidir. Nível 1 é o teto adequado."
+   },
+   {
+    "id": "F8",
+    "nota": 5,
+    "justificativa": "Escolher o futuro preferível e as competências a desenvolver envolve valores, prioridades e responsabilização que não se delegam. A IA pode redigir insumos e alternativas, mas a decisão deve ser tomada e assumida por pessoas. Nível 0 é coerente."
+   },
+   {
+    "id": "C1",
+    "nota": 2,
+    "justificativa": "Capacidade agêntica baixa em 2035 é pouco plausível, dado o ritmo atual dos agentes. A verificação baixa é plausível, e o papel de assistente pode persistir em organizações cautelosas. Como cenário geral, porém, parece improvável."
+   },
+   {
+    "id": "C2",
+    "nota": 2,
+    "justificativa": "Verificação e proveniência amadurecerem antes da autonomia contraria a dinâmica do mercado, em que a capacidade costuma avançar mais rápido que a auditoria. Pode ocorrer em setores regulados ou em nichos, mas como panorama geral é pouco provável."
+   },
+   {
+    "id": "C4",
+    "nota": 3,
+    "justificativa": "É plausível em parte: referências, rastreabilidade e auditoria podem amadurecer em domínios delimitados, como a triagem bibliográfica. Maturidade ampla da verificação em nove anos é incerta e desigual entre organizações. É o cenário desejável, não o mais provável."
+   },
+   {
+    "id": "C3",
+    "nota": 5,
+    "justificativa": "É o mais plausível: agentes avançam rápido, e pressões de custo e competição levam à adoção antes de referências e rastreabilidade maduras. Muitas organizações podem delegar da varredura à priorização sem conseguir conferir. É também o que mais exige atenção."
+   }
+  ]
+ },
+ "data_utc": "2026-12-19T16:59:02Z"
+}

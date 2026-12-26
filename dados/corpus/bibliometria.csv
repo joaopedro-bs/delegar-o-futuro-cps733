@@ -1,0 +1,166 @@
+id,ano_referencia,venue,tipo_publicacao,idioma_norm,citacoes_openalex
+O1,2026,CHI Conference on Human Factors in Computing Systems,conference-paper,en,9
+O11,2025,,,,5
+O111,2025,,publication,en,
+O115,2026,,thesis,de,0
+O12,2026,Green Analytical Chemistry,,en,8
+O124,2025,AI,,en,12
+O146,2026,System research and information technologies,article,en,0
+O154,2025,,,,3
+O168,2022,PDXScholar  (Portland State University),dissertation,en,1
+O177,2026,European Journal of Futures Research,article,en,0
+O18,2026,Systems,,en,0
+O19,2026,foresight,article,en,0
+O20,2026,,patent,,3
+O206,2024,,conference-paper,en,45
+O21,2020,,research article,en,56
+O217,2026,,,,0
+O23,2025,,,,7
+O230,2024,Вестник университета,,en,0
+O251,2022,,,,73
+O26,2026,Journal of Medical Internet Research,article,en,2
+O266,2023,,,,
+O27,2022,,research article,en,28
+O28,2026,,,,0
+O29,2025,,,,1
+O3,2025,,conference paper,,0
+O30,2025,,thesis,,
+O33,2026,,,,2
+O34,2020,Futures,publication,en,
+O35,2024,,,,1
+O36,2023,,,,177
+O37,2025,,journal article,,4
+O39,2024,,conference paper,,1
+O41,2026,,,,1
+O42,2026,Urban Planning and Construction,publication,und,
+O43,2026,,book,,1
+O44,2024,,thesis,,0
+O45,2026,Procedia Computer Science,conference-paper,en,2
+O47,2025,,,,6
+O5,2023,,thesis,,0
+O50,2025,,conference paper,,1
+O51,2025,,,,0
+O53,2026,,publication,und,
+O54,2026,,,,0
+O58,2025,,,,23
+O6,2025,,,,0
+O61,2023,,,,17
+O62,2023,,,,2
+O63,2026,,publication,en,
+O65,2026,Journal of Sustainable Competitive Intelligence,publication,und,
+O67,2026,Strategy &amp; Leadership,publication,en,
+O7,2022,,conference paper,,
+O8,2025,,,,1
+E001,2021,Technological Forecasting and Social Change,article,en,
+E002,2021,Technological Forecasting and Social Change,article,en,
+E003,2026,Fraunhofer-Publica (Fraunhofer-Gesellschaft),conference-paper,en,
+E004,2023,Futures,article,en,
+E005,2022,Journal of Informetrics,article,en,
+E006,2021,Knowledge-Based Systems,article,en,
+E007,2026,Revista dos Mestrados Profissionais,article,pt,
+E008,2022,Technological Forecasting and Social Change,article,en,
+E009,2026,Proceedings of the conference - Association for Computational Linguistics. Meeting,conference-paper,en,
+E011,2021,Lecture Notes in Computer Science,conference-paper,en,
+E012,2026,Information,article,en,
+E013,2024,foresight,article,en,
+E014,2026,European Journal of Futures Research,article,en,
+E015,2025,Machine Learning: Science and Technology,article,en,
+E016,2026,Procedia Computer Science,conference-paper,en,
+E017,2024,Journal of Artificial Intelligence for Sustainable Development,article,en,
+E018,2024,European Journal of Futures Research,article,en,
+E019,2023,Technological Forecasting and Social Change,article,en,
+E020,2022,Technological Forecasting and Social Change,article,en,
+E021,2026,Scientometrics,article,en,
+E022,2023,BMJ Open,review,en,
+E023,2021,Technological Forecasting and Social Change,article,en,
+E024,2026,Journal of Informetrics,article,en,
+E025,2026,Fraunhofer-Publica (Fraunhofer-Gesellschaft),conference-paper,de,
+E026,2020,Scientometrics,article,en,
+E027,2024,IEEE Transactions on Engineering Management,article,en,
+E028,2021,Energies,article,en,
+E029,2023,ACM/SPEC International Conference on Performance Engineering (ICPE),conference-paper,en,
+E030,2020,IEEE Symposium Series on Computational Intelligence (SSCI),conference-paper,en,
+E033,2023,Systems,article,en,
+E034,2026,Advances in Science and Technology – Research Journal,article,en,
+E035,2025,International Conference on Computer and Applications (ICCA),conference-paper,en,
+E037,2026,arXiv,preprint,en,
+E038,2020,International Conference on Information Visualisation (IV),conference-paper,en,
+E039,2024,IEEE Transactions on Engineering Management,article,en,
+E040,2024,Hawaii International Conference on System Sciences (HICSS),conference-paper,en,
+E044,2024,Technological Forecasting and Social Change,article,en,
+E045,2024,Journal of Marine Science and Engineering,article,en,
+E046,2026,Simulation & Gaming,article,en,
+E048,2022,Research Square,preprint,en,
+E049,2021,IEEE International Conference on Big Data (BigData),conference-paper,en,
+E050,2026,Futures & Foresight Science,article,en,
+E051,2022,Asian Journal of Technology Innovation,article,en,
+E052,2021,Complexity,article,en,
+E053,2024,Technology Analysis and Strategic Management,article,en,
+E054,2024,BIG D,article,en,
+E055,2025,PeerJ Computer Science,article,en,
+E056,2024,International Journal For Multidisciplinary Research,article,en,
+E057,2025,Fraunhofer-Publica (Fraunhofer-Gesellschaft),conference-paper,de,
+E058,2020,Scientometrics,article,en,
+E059,2026,Data Science and Informetrics,article,en,
+E060,2025,IEEE Middle East Conference on Communications and Networking (MECOM),conference-paper,en,
+E061,2025,foresight,article,en,
+E062,2026,Journal of Pathology Informatics,article,en,
+E063,2026,Scientometrics,article,en,
+E065,2021,Scientometrics,article,en,
+E067,2024,IEEE Transactions on Engineering Management,article,en,
+E068,2021,Technological Forecasting and Social Change,article,en,
+E071,2025,Humanities and Social Sciences Communications,article,en,
+E073,2022,RiuNet (Universitat Politècnica de València),dissertation,en,
+E074,2026,arXiv,preprint,en,
+E075,2021,Market economy problems,article,en,
+E076,2026,Management international,article,en,
+E077,2026,,conference-paper,en,
+E078,2021,Scientometrics,article,en,
+E079,2021,IEEE International Conference on Big Data (BigData),conference-paper,en,
+E080,2020,Proceedings of the National Academy of Sciences,article,en,
+E082,2026,arXiv,preprint,en,
+E083,2026,Revista Amazónica. Ciencia y Tecnología,article,es,
+E084,2021,Scientometrics,article,en,
+E086,2020,Technological Forecasting and Social Change,article,en,
+E088,2021,Futures,article,en,
+E090,2022,Applied Sciences,article,en,
+E091,2021,IEEE Access,article,en,
+E092,2022,Axioms,article,en,
+E093,2023,Frontiers in Energy Research,article,en,
+E094,2021,Technological Forecasting and Social Change,article,en,
+E095,2022,Processes,article,en,
+E096,2025,Information,article,en,
+E097,2026,Scientific Journal of Economics and Management Research,article,en,
+E098,2020,Technological Forecasting and Social Change,article,en,
+E099,2026,Machine Learning and Knowledge Extraction,article,en,
+E100,2020,Proceedings of the AAAI Conference on Artificial Intelligence,conference-paper,en,
+E101,2026,Big Data and Cognitive Computing,article,en,
+E102,2022,International Symposium on Information and Communication Technology,conference-paper,en,
+E103,2021,Applied Sciences,article,en,
+E104,2023,International Conference on Information Visualisation (IV),conference-paper,en,
+E105,2023,International Conference on Information Visualisation (IV),conference-paper,en,
+E107,2024,Heliyon,article,en,
+E108,2026,Strategy and Leadership,article,en,
+E109,2026,Public Policy and Administration,article,en,
+E110,2020,Expert Systems with Applications,article,en,
+E112,2026,International Scientific Spectrum,article,en,
+E114,2025,Scientific Data,data-paper,en,
+E115,2026,Zenodo (CERN European Organization for Nuclear Research),preprint,en,
+E118,2022,Expert Systems with Applications,article,en,
+E119,2025,IEEE Transactions on Engineering Management,article,en,
+E121,2023,Energies,article,en,
+E122,2023,Technological Forecasting and Social Change,article,en,
+E123,2020,Sustainability,article,en,
+E124,2026,Language Resources and Evaluation Conference (LREC),conference-paper,en,
+E125,2021,IEEE International Conference on Big Data (BigData),conference-paper,en,
+E126,2026,ACM International Conference on Information and Knowledge Management (CIKM),conference-paper,en,
+E129,2026,Frontiers in Education,article,en,
+E132,2023,European Journal of Futures Research,article,en,
+E133,2025,International Conference on Computer Supported Cooperative Work in Design (CSCWD),conference-paper,en,
+E134,2025,Applied Sciences,article,en,
+E142,2021,Technovation,article,en,
+E149,2023,IEEE International Conference on Industrial Engineering and Engineering Management (IEEM),conference-paper,en,
+E150,2024,Research Synthesis Methods,review,en,
+E153,2021,IEEE International Conference on Big Data (BigData),conference-paper,en,
+E154,2023,theses.fr (ABES),dissertation,fr,
+E155,2024,Proceedings of the AAAI/ACM Conference on AI Ethics and Society,conference-paper,en,

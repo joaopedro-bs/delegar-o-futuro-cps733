@@ -1,0 +1,60 @@
+id,delegacao,verificacao,base,veredito
+O1,comp,rob,resumo,conforme
+O3,comp,fra,resumo,conforme
+O5,alta,rob,resumo,divida
+O6,comp,fra,resumo,conforme
+O7,comp,fra,resumo,conforme
+O8,comp,fra,resumo,conforme
+O11,comp,rob,texto completo,conforme
+O12,comp,fra,resumo,conforme
+O18,comp,rob,texto completo,conforme
+O20,comp,fra,resumo,conforme
+O23,alta,rob,resumo,conforme
+O27,comp,fra,resumo,conforme
+O28,comp,fra,resumo,conforme
+O29,alta,fra,resumo,divida
+O42,comp,rob,texto completo,conforme
+O44,alta,fra,resumo,divida
+O54,comp,fra,resumo,divida
+O67,alta,fra,texto completo,divida
+O111,alta,rob,texto completo,divida
+O124,alta,rob,texto completo,divida
+O146,alta,fra,texto completo,divida
+O168,comp,rob,texto completo,conforme
+O177,alta,rob,texto completo,conforme
+O217,comp,rob,texto completo,conforme
+O230,alta,fra,texto completo,divida
+O251,comp,rob,texto completo,conforme
+E003,comp,rob,resumo,conforme
+E006,alta,fra,resumo,divida
+E007,alta,fra,resumo,divida
+E012,comp,rob,resumo,conforme
+E014,comp,fra,resumo,conforme
+E018,comp,fra,resumo,conforme
+E019,comp,fra,resumo,conforme
+E029,alta,fra,resumo,divida
+E033,alta,fra,resumo,divida
+E034,comp,rob,resumo,conforme
+E040,comp,fra,resumo,conforme
+E050,comp,rob,resumo,conforme
+E054,comp,fra,resumo,conforme
+E056,alta,rob,resumo,divida
+E057,comp,fra,resumo,conforme
+E061,comp,fra,resumo,conforme
+E062,alta,rob,resumo,divida
+E063,comp,rob,resumo,conforme
+E074,alta,rob,resumo,conforme
+E086,comp,fra,resumo,conforme
+E094,comp,fra,resumo,conforme
+E095,comp,fra,resumo,conforme
+E096,comp,fra,resumo,conforme
+E098,comp,fra,resumo,conforme
+E101,comp,fra,resumo,conforme
+E104,comp,fra,resumo,conforme
+E105,comp,fra,resumo,conforme
+E118,alta,rob,resumo,divida
+E129,alta,rob,resumo,divida
+E132,alta,rob,resumo,conforme
+E133,alta,rob,resumo,divida
+E134,comp,fra,resumo,conforme
+E155,comp,rob,resumo,conforme

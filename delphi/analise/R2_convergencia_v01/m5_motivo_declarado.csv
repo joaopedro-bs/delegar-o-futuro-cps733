@@ -1,0 +1,9 @@
+mudou_real,mudou_decl,motivo,n,braco
+sim,sim,argumento_novo,185,"com feedback, 72"
+sim,sim,reconsideracao_propria,21,"com feedback, 72"
+sim,sim,posicao_do_grupo,6,"com feedback, 72"
+nao,nao,nao_mudou,720,"com feedback, 72"
+nao,sim,reconsideracao_propria,2,"com feedback, 72"
+nao,sim,argumento_novo,2,"com feedback, 72"
+sim,sim,reconsideracao_propria,17,"controle, 18"
+nao,nao,nao_mudou,217,"controle, 18"

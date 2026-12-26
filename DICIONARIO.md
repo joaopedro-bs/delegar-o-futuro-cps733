@@ -1,0 +1,44 @@
+# Dicionário de dados
+
+Todos os CSVs usam UTF-8 e vírgula. Listas dentro de uma célula são separadas por ponto e vírgula.
+
+## Identificadores
+
+`O` + número: obra vinda da busca nas bases. `E` + número: obra vinda do *snowballing*. `AUD` + número: registro da auditoria dos excluídos; a AUD045 entrou no corpus como O266. `S1`, `S2`, `M20` e `M23`: obras usadas como semente e fora do corpus.
+
+## Códigos
+
+- **Fases:** F1 enquadramento; F2 varredura e triagem; F3 detecção de sinais fracos; F4 análise e estruturação; F5 interpretação; F6 geração de cenários; F7 avaliação e priorização; F8 decisão e tradução em ação; F9 comunicação e registro.
+- **Níveis de delegação:** 0, a pessoa executa; 1, a IA sugere e a pessoa decide cada item; 2, a IA executa e a pessoa verifica por amostragem ou exceção; 3, a IA executa sem verificação humana. `nd`: não descrito.
+- **Verificação:** `risco`, conferência contra uma referência; `contestação`, juízo humano que questiona a saída; `ambos`; `ausente`; `não descrito`.
+- **Classificação:** `conforme`; `dívida de coordenação` (delegação acima do teto, ou verificação só de risco em fase de incerteza com dispensa declarada do juízo humano); `indeterminado`; `não aplicável`.
+- **Grupos temáticos:** G1 *skills foresight*; G2 *horizon scanning*, *weak signals* e tendências; G3 cenários, modelagem participativa e Delphi; G4 *workflows* de ciclo completo; G5 revisões, *benchmarks*, *forecasting* computacional e estudos transversais; G6 *technology opportunity discovery*, convergência e previsão com patentes e artigos.
+- **Cenários 2035:** C1 a C4, pela combinação de capacidade agêntica e maturidade da verificação.
+
+## `dados/corpus`
+
+- `corpus.csv`: uma linha por obra. `base_da_classificacao` diz se a leitura foi do texto completo ou só do resumo. `analise` é a frase que justifica a classificação; `FT` indica texto completo. `chave_bib` liga a obra a `corpus.bib`.
+- `bibliometria.csv`: ano, veículo, tipo, idioma e citações no OpenAlex (vazio quando não há dado).
+
+## `dados/matriz`, `cenarios`, `futures_wheel` e `mapa_2x2`
+
+- `matriz_delegacao.csv`: por fase, condição (risco ou incerteza), teto (`nivel_admissivel`), mecanismo e obras de apoio. A versão `v02` é a que os painelistas do Delphi viram.
+- `cenarios_2035.csv`: por cenário e fase, nível provável, teto e se há dívida.
+- `futures_wheel.csv`: um registro por par nó e obra. `ordem_anel` é a ordem da consequência; `pai` é o nó de origem.
+- `mapa_2x2.csv`: `delegacao` é `comp` (a pessoa decide ou valida) ou `alta`; `verificacao` é `rob` (com procedimento) ou `fra` (frágil).
+
+## `dados/selecao`
+
+- `log_buscas.csv`: uma linha por execução de busca, com a sintaxe usada e as contagens.
+- `triagem_*.csv`: decisão do classificador por registro com resumo: `include`, `exclude` ou `manual_review`. `perfil` é a versão das regras em `protocolo/perfil_de_triagem_v3.yaml`. A rodada anterior de *snowballing* (71 registros) fica à parte e não compõe as contagens do corpus.
+- `validacao_cega_60.csv`: julgamento do autor e do classificador nos mesmos 60 registros.
+- `auditoria_excluidos_60.csv`: revisão de 60 registros que o classificador excluiu.
+- `revisao_encaminhados_*.csv`: decisão do autor sobre os registros encaminhados, pareceres de apoio dos modelos e situação final. `adjacente` fica só no referencial; `familia_obra_5` conta junto com a obra O5.
+- `snowballing_sementes.csv` e `snowballing_funil_coleta.json`: sementes e contagens da coleta.
+
+## `delphi`
+
+- `saidas/<etapa>/<painelista>.json`: *prompt* e resposta bruta. Etapas: `piloto`, `R1`, `base` (sem persona), `reteste`, `R2`, `R2_controle` (sem *feedback*) e `R3`.
+- Painelista: `P1` a `P8` (persona), `cla`, `gpt` ou `gem` (família do modelo) e `mal`, `int` ou `dur` (exigência de evidência: maleável, intermediária ou linha-dura).
+- `log_delphi.csv` e `log_delphi_v02.csv`: uma linha por chamada, com modelo, *tokens*, custo e latência. O primeiro cobre o piloto; o segundo, as demais etapas.
+- `analise/`: tabelas geradas pelos `analisar_delphi_*.py`.

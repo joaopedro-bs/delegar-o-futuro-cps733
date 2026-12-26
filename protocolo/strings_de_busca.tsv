@@ -1,0 +1,55 @@
+string_id	base	query_id	query
+S1	openalex	S1	("strategic foresight" OR "technology foresight" OR "corporate foresight" OR "horizon scanning" OR "scenario planning" OR "futures studies") AND ("large language model" OR "generative AI" OR "artificial intelligence")
+S2	openalex	S2	("delegation" OR "human-in-the-loop" OR "human-AI collaboration" OR "levels of automation") AND ("foresight" OR "scenario planning" OR "horizon scanning")
+S3	openalex	S3	("corporate university" OR "skills foresight" OR "future skills" OR "workforce planning" OR "competency forecasting" OR "competence forecasting") AND ("artificial intelligence" OR "generative AI")
+S4	openalex	S4	("Delphi" OR "expert elicitation") AND ("large language model" OR "generative AI")
+S5	openalex	S5	("weak signal" OR "trend detection" OR "futures wheel" OR "impact analysis") AND ("large language model" OR "artificial intelligence") AND ("foresight" OR "futures")
+S1	semantic_scholar	S1a	generative AI strategic foresight
+S1	semantic_scholar	S1b	large language models scenario planning
+S1	semantic_scholar	S1c	artificial intelligence horizon scanning
+S2	semantic_scholar	S2a	human-AI collaboration foresight
+S2	semantic_scholar	S2b	delegation to AI strategic foresight
+S2	semantic_scholar	S2c	human-in-the-loop scenario planning
+S3	semantic_scholar	S3a	artificial intelligence future skills forecasting
+S3	semantic_scholar	S3b	AI workforce planning skills anticipation
+S3	semantic_scholar	S3c	corporate university artificial intelligence
+S4	semantic_scholar	S4a	large language model Delphi study
+S4	semantic_scholar	S4b	generative AI expert elicitation
+S5	semantic_scholar	S5a	large language models weak signal detection
+S5	semantic_scholar	S5b	AI trend detection foresight
+S5	semantic_scholar	S5c	futures wheel artificial intelligence
+S1	crossref	S1a	generative AI strategic foresight
+S1	crossref	S1b	large language models scenario planning
+S1	crossref	S1c	artificial intelligence horizon scanning
+S2	crossref	S2a	human-AI collaboration foresight
+S2	crossref	S2b	delegation to AI strategic foresight
+S2	crossref	S2c	human-in-the-loop scenario planning
+S3	crossref	S3a	artificial intelligence future skills forecasting
+S3	crossref	S3b	AI workforce planning skills anticipation
+S3	crossref	S3c	corporate university artificial intelligence
+S4	crossref	S4a	large language model Delphi study
+S4	crossref	S4b	generative AI expert elicitation
+S5	crossref	S5a	large language models weak signal detection
+S5	crossref	S5b	AI trend detection foresight
+S5	crossref	S5c	futures wheel artificial intelligence
+S1	doaj	S1	("strategic foresight" OR "technology foresight" OR "corporate foresight" OR "horizon scanning" OR "scenario planning" OR "futures studies") AND ("large language model" OR "generative AI" OR "artificial intelligence") AND bibjson.year:[2020 TO 2026]
+S2	doaj	S2	("delegation" OR "human-in-the-loop" OR "human-AI collaboration" OR "levels of automation") AND ("foresight" OR "scenario planning" OR "horizon scanning") AND bibjson.year:[2020 TO 2026]
+S3	doaj	S3	("corporate university" OR "skills foresight" OR "future skills" OR "workforce planning" OR "competency forecasting" OR "competence forecasting") AND ("artificial intelligence" OR "generative AI") AND bibjson.year:[2020 TO 2026]
+S4	doaj	S4	("Delphi" OR "expert elicitation") AND ("large language model" OR "generative AI") AND bibjson.year:[2020 TO 2026]
+S5	doaj	S5	("weak signal" OR "trend detection" OR "futures wheel" OR "impact analysis") AND ("large language model" OR "artificial intelligence") AND ("foresight" OR "futures") AND bibjson.year:[2020 TO 2026]
+S1	core	S1	("strategic foresight" OR "technology foresight" OR "corporate foresight" OR "horizon scanning" OR "scenario planning" OR "futures studies") AND ("large language model" OR "generative AI" OR "artificial intelligence") AND yearPublished>=2020
+S2	core	S2	("delegation" OR "human-in-the-loop" OR "human-AI collaboration" OR "levels of automation") AND ("foresight" OR "scenario planning" OR "horizon scanning") AND yearPublished>=2020
+S3	core	S3	("corporate university" OR "skills foresight" OR "future skills" OR "workforce planning" OR "competency forecasting" OR "competence forecasting") AND ("artificial intelligence" OR "generative AI") AND yearPublished>=2020
+S4	core	S4	("Delphi" OR "expert elicitation") AND ("large language model" OR "generative AI") AND yearPublished>=2020
+S5	core	S5	("weak signal" OR "trend detection" OR "futures wheel" OR "impact analysis") AND ("large language model" OR "artificial intelligence") AND ("foresight" OR "futures") AND yearPublished>=2020
+S1	openaire	S1a	("strategic foresight" OR "corporate foresight") AND ("generative AI" OR "large language model")
+S1	openaire	S1b	("horizon scanning" OR "scenario planning") AND ("generative AI" OR "artificial intelligence")
+S1	openaire	S1c	("technology foresight" OR "futures studies") AND ("artificial intelligence" OR "large language model")
+S2	openaire	S2a	("human-AI collaboration" OR "human-in-the-loop") AND ("foresight" OR "scenario planning")
+S2	openaire	S2b	("delegation" OR "levels of automation") AND ("foresight" OR "horizon scanning")
+S3	openaire	S3a	("future skills" OR "skills foresight") AND ("artificial intelligence" OR "generative AI")
+S3	openaire	S3b	("workforce planning" OR "corporate university") AND ("artificial intelligence" OR "generative AI")
+S3	openaire	S3c	("competency forecasting" OR "competence forecasting") AND "artificial intelligence"
+S4	openaire	S4a	("Delphi" OR "expert elicitation") AND ("large language model" OR "generative AI")
+S5	openaire	S5a	("weak signal" OR "trend detection") AND ("large language model" OR "artificial intelligence") AND "foresight"
+S5	openaire	S5b	("futures wheel" OR "impact analysis") AND ("artificial intelligence" OR "large language model") AND "foresight"

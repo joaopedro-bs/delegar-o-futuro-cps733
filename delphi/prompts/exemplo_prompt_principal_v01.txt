@@ -1,0 +1,59 @@
+Agora veja a proposta de um pesquisador.
+
+REGRA DE CONDIÇÃO USADA NA PROPOSTA
+Risco: o erro pode ser definido antes, por um critério ou uma referência, e sua taxa pode ser estimada numa amostra. Teto proposto: nível 2; nível 3 só para subtarefa mecânica e reversível com conferência automática completa.
+Incerteza: os erros possíveis não podem ser listados antes (omissões, enquadramento, contexto); uma amostra não encontra o que ninguém previu. Teto proposto: nível 1, com mecanismo de contestação.
+Incerteza mais escolha normativa (futuro preferível e responsabilização): teto proposto nível 0; a IA entra só como insumo.
+
+BLOCO A — FASES (proposta)
+F1 — Enquadramento: definição do escopo, das perguntas, do horizonte, das fontes e dos critérios de relevância.
+   Condição: incerteza (o erro típico é a omissão: o que ninguém perguntou não aparece em amostra alguma).
+   Nível máximo proposto: 1.
+   Mecanismo requerido: enquadramento feito e registrado por humanos; a IA pode sugerir alternativas; revisão por pessoas de perspectivas diferentes.
+F2 — Varredura e triagem: recuperação, coleta, deduplicação e triagem de documentos por um critério declarado.
+   Condição: risco (o erro (falso negativo ou falso positivo frente ao critério) é definível antes, e sua taxa pode ser estimada numa amostra rotulada).
+   Nível máximo proposto: 2.
+   Mecanismo requerido: amostra rotulada por humanos, recall e precisão contra uma referência, auditoria dos excluídos; nível 3 apenas em subtarefa mecânica e reversível, como a deduplicação por DOI.
+F3 — Detecção de sinais fracos: identificação do que é novo ou emergente antes de existir referência.
+   Condição: incerteza (o sinal fraco não tem referência rotulada quando aparece; só se valida depois).
+   Nível máximo proposto: 1.
+   Mecanismo requerido: validação por especialistas, em entrevista ou workshop, e triangulação de métodos; o backtesting retrospectivo conta como indício.
+F4 — Análise e estruturação: agrupamento, extração de relações, ontologias e ligação entre tecnologias e competências.
+   Condição: risco (com rastreabilidade, a saída pode ser conferida contra a fonte).
+   Nível máximo proposto: 2.
+   Mecanismo requerido: rastreabilidade até a fonte e comparação com estrutura feita por humanos; o consenso entre modelos pode reforçar essas conferências, mas não as substitui.
+F5 — Interpretação: significado dos sinais e tendências para as competências da organização; separação entre tendência e ruído.
+   Condição: incerteza (depende de contexto organizacional que os dados não contêm).
+   Nível máximo proposto: 1.
+   Mecanismo requerido: interpretação contextual feita por humanos, que contestam a leitura proposta pela IA.
+F6 — Geração de cenários: produção de futuros alternativos e narrativas.
+   Condição: incerteza (não existe futuro de referência para conferir a saída, e o texto fluente induz confiança excessiva).
+   Nível máximo proposto: 1.
+   Mecanismo requerido: a saída vale como rascunho até passar por contestação e síntese humanas; a checagem de consistência pode ser automatizada (subtarefa de risco, nível 2).
+F7 — Avaliação e priorização: pontuação, Delphi e ranking de tecnologias e competências.
+   Condição: incerteza (mistura previsão, que só se confere depois, com juízo de importância).
+   Nível máximo proposto: 1.
+   Mecanismo requerido: painel humano em que a IA entra como participante declarado; validação retrospectiva apenas da parte preditiva; a convergência do painel, sozinha, não prova validade.
+F8 — Decisão e tradução em ação: escolha do futuro preferível e das competências a desenvolver (Model e Moment da UC).
+   Condição: incerteza + juízo normativo (envolve valores e responsabilização, além de conhecimento).
+   Nível máximo proposto: 0.
+   Mecanismo requerido: decisão tomada e assumida por humanos; a IA entra apenas como insumo redigido.
+F9 — Comunicação e registro: relatórios, painéis e explicação de agrupamentos.
+   Condição: risco (a fidelidade ao que foi decidido pode ser conferida contra as fontes).
+   Nível máximo proposto: 2.
+   Mecanismo requerido: conferência de fidelidade contra as decisões e as fontes, com rastreabilidade.
+
+BLOCO B — CENÁRIOS PARA 2035
+Eixos: capacidade agêntica da IA (baixa ou alta) × maturidade da verificação e da proveniência (baixa ou alta).
+C1 — Assistente vigiado (capacidade agêntica baixa; maturidade da verificação baixa): A IA atua como assistente: amplia a varredura e redige relatórios, e as pessoas enquadram, interpretam e decidem. O ganho fica concentrado na varredura e na redação.
+C2 — Verificação à frente (capacidade agêntica baixa; maturidade da verificação alta): Referências validadas, rastreabilidade até a fonte e protocolos de auditoria amadurecem antes dos agentes autônomos. As organizações poderiam delegar mais do que de fato delegam.
+C3 — Delegação a descoberto (capacidade agêntica alta; maturidade da verificação baixa): Agentes de IA contínuos e de várias etapas executam da varredura à priorização, sem referências validadas nem rastreabilidade que permitam conferir o que fazem.
+C4 — Delegação calibrada (capacidade agêntica alta; maturidade da verificação alta): Agentes contínuos operam com referências validadas, rastreabilidade e auditoria. Subtarefas conferíveis podem ser automatizadas por completo; interpretação, priorização e decisão continuam com pessoas.
+
+TAREFA
+Bloco A: para cada fase, dê sua concordância com o nível máximo proposto (1 = discordo totalmente, 2 = discordo, 3 = neutro, 4 = concordo, 5 = concordo totalmente) e uma justificativa de até 60 palavras.
+Bloco B: para cada cenário, dê a plausibilidade de ele ocorrer até 2035 (1 = implausível … 5 = muito plausível) e uma justificativa de até 60 palavras.
+
+FORMATO (só JSON válido, nada fora dele):
+{"itens": [{"id": "F1", "nota": 4, "justificativa": "..."}, {"id": "C1", "nota": 3, "justificativa": "..."}]}
+Inclua os 13 itens, nesta ordem: F1, F2, F3, F4, F5, F6, F7, F8, F9, C1, C2, C3, C4.

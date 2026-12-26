@@ -1,0 +1,266 @@
+id,doi,triagem,decisao_autor,parecer_gpt,parecer_claude,status_final,base_da_decisao
+O1,10.1145/3772318.3790712,include,incluir,incluir,incluir,incluir,resumo
+O2,,include,excluir,excluir,incluir,excluir,resumo
+O3,10.24406/publica-6892,include,incluir,incluir,incluir,incluir,resumo
+O4,,include,excluir,excluir,incluir,excluir,resumo
+O5,10.25593/open-fau-258,include,incluir,incluir,incluir,incluir,resumo
+O6,10.1109/ismsit67332.2025.11268250,include,incluir,incluir,incluir,incluir,resumo
+O7,,include,incluir,incluir,incluir,incluir,resumo
+O8,10.2760/5714049,include,incluir,incluir,incluir,incluir,resumo
+O9,10.21203/rs.3.rs-6449315/v1,include,excluir,incluir,duvida,excluir,texto completo
+O10,,include,excluir,excluir,incluir,excluir,resumo
+O11,10.3390/info16070605,include,incluir,incluir,incluir,incluir,texto completo
+O12,10.1016/j.greeac.2025.100318,include,incluir,incluir,incluir,incluir,resumo
+O13,,include,excluir,excluir,excluir,excluir,resumo
+O14,,include,excluir,excluir,duvida,excluir,resumo
+O15,10.1016/j.futures.2026.103932,include,excluir,incluir,duvida,excluir,texto completo
+O16,,include,excluir,excluir,excluir,excluir,resumo
+O17,,include,excluir,excluir,excluir,excluir,resumo
+O18,10.3390/systems14091060,include,duvida,incluir,incluir,incluir,texto completo
+O19,10.1108/fs-09-2025-0214,include,incluir,incluir,incluir,incluir,resumo
+O20,10.1016/j.techfore.2026.124613,include,incluir,incluir,incluir,incluir,resumo
+O21,10.3390/su12197848,include,incluir,incluir,incluir,incluir,resumo
+O22,,include,excluir,excluir,incluir,excluir,resumo
+O23,10.48550/arxiv.2504.01627,include,incluir,incluir,incluir,incluir,resumo
+O24,,include,excluir,excluir,incluir,excluir,resumo
+O25,10.26083/tuprints-00023485,include,excluir,excluir,duvida,excluir,resumo
+O26,10.2196/78702,include,incluir,incluir,incluir,incluir,resumo
+O27,10.1007/s11042-021-10972-3,include,incluir,incluir,incluir,incluir,resumo
+O28,10.2139/ssrn.7090101,include,incluir,incluir,incluir,incluir,resumo
+O29,10.36922/aih025340067,include,incluir,incluir,incluir,incluir,resumo
+O30,,include,incluir,incluir,duvida,incluir,resumo
+O31,10.30525/2661-5169/2026-2-7,include,duvida,duvida,incluir,excluir,texto completo
+O32,,include,excluir,excluir,excluir,excluir,resumo
+O42,,include,incluir,incluir,incluir,incluir,resumo
+O49,,include,excluir,excluir,excluir,excluir,resumo
+O53,,include,incluir,incluir,incluir,incluir,resumo
+O54,10.54941/ahfe1007379,include,incluir,incluir,duvida,incluir,resumo
+O67,,include,incluir,incluir,incluir,incluir,resumo
+O72,10.36923/imf.v1i1.413,manual_review,excluir,excluir,duvida,excluir,texto completo
+O73,,manual_review,excluir,excluir,excluir,excluir,resumo
+O75,,manual_review,duvida,duvida,,duvida,resumo
+O79,10.1016/j.futures.2026.103958,manual_review,duvida,excluir,incluir,adjacente,texto completo
+O86,,manual_review,excluir,excluir,excluir,excluir,resumo
+O90,10.17323/2500-2597.2024.2.6.20,manual_review,duvida,duvida,duvida,excluir,texto completo
+O99,10.4018/979-8-3373-9340-7.ch007,manual_review,duvida,duvida,duvida,duvida,resumo
+O104,,manual_review,excluir,excluir,duvida,excluir,resumo
+O107,,manual_review,excluir,excluir,excluir,excluir,resumo
+O109,10.34190/eckm.27.1.4971,manual_review,duvida,duvida,duvida,adjacente,texto completo
+O119,10.1017/s0266462325101141,manual_review,incluir,duvida,incluir,duvida,texto completo
+O120,10.1002/9781394468157.ch5,manual_review,excluir,duvida,incluir,excluir,texto completo
+O124,10.3390/ai6110294,manual_review,duvida,duvida,incluir,incluir,texto completo
+O126,,manual_review,excluir,excluir,excluir,excluir,resumo
+O127,10.1080/08956308.2025.2557147,manual_review,duvida,duvida,incluir,adjacente,texto completo
+O136,10.1922/comdem.v3i6s.18863,manual_review,excluir,excluir,duvida,excluir,texto completo
+O140,10.1002/ffo2.148,manual_review,excluir,duvida,incluir,excluir,texto completo
+O142,,manual_review,excluir,excluir,excluir,excluir,resumo
+O146,10.20535/srit.2308-8893.2026.2.09,manual_review,duvida,duvida,incluir,incluir,texto completo
+O147,,manual_review,excluir,duvida,incluir,excluir,resumo
+O148,10.5281/zenodo.23105089,manual_review,duvida,duvida,incluir,excluir,texto completo
+O149,10.2139/ssrn.4541396,manual_review,excluir,duvida,incluir,excluir,texto completo
+O150,10.1177/19467567251330210,manual_review,excluir,duvida,incluir,adjacente,texto completo
+O151,10.24251/hicss.2026.712,manual_review,excluir,duvida,incluir,adjacente,texto completo
+O152,10.1016/j.eng.2024.06.012,manual_review,incluir,incluir,duvida,adjacente,texto completo
+O158,10.2139/ssrn.4494272,manual_review,excluir,excluir,duvida,excluir,resumo
+O159,,manual_review,duvida,duvida,incluir,duvida,resumo
+O162,,manual_review,excluir,duvida,incluir,excluir,resumo
+O163,10.18235/0013125,manual_review,incluir,incluir,incluir,excluir,texto completo
+O166,,manual_review,excluir,incluir,incluir,excluir,resumo
+O168,10.15760/etd.7878,manual_review,incluir,incluir,incluir,incluir,texto completo
+O169,10.1007/978-3-031-26490-0_4,manual_review,duvida,duvida,incluir,adjacente,texto completo
+O172,10.3390/fi17010048,manual_review,duvida,duvida,incluir,adjacente,texto completo
+O177,10.1186/s40309-026-00302-x,manual_review,duvida,duvida,incluir,incluir,texto completo
+O179,10.4018/979-8-3373-7645-5.ch006,manual_review,excluir,duvida,duvida,excluir,resumo
+O182,10.1017/s026646232610405x,manual_review,excluir,excluir,duvida,excluir,resumo
+O188,,manual_review,excluir,duvida,incluir,excluir,texto completo
+O199,10.70670/sra.v3i2.2468,manual_review,excluir,incluir,duvida,excluir,texto completo
+O200,10.1017/pds.2026.10595,manual_review,duvida,duvida,incluir,adjacente,texto completo
+O204,10.1002/ffo2.70052,manual_review,excluir,excluir,incluir,excluir,resumo
+O205,,manual_review,duvida,duvida,,duvida,resumo
+O208,10.3390/app16136715,manual_review,duvida,duvida,duvida,excluir,texto completo
+O209,,manual_review,excluir,excluir,excluir,excluir,resumo
+O213,10.37547/tajet/volume08issue09-04,manual_review,duvida,duvida,,duvida,resumo
+O216,,manual_review,excluir,excluir,excluir,excluir,resumo
+O217,10.2139/ssrn.7650599,manual_review,incluir,duvida,incluir,incluir,texto completo
+O219,10.1111/puar.70048,manual_review,excluir,duvida,incluir,excluir,resumo
+O221,,manual_review,excluir,excluir,excluir,excluir,resumo
+O222,10.4337/9781035310586.00023,manual_review,excluir,duvida,incluir,excluir,resumo
+O230,10.26425/1816-4277-2024-3-5-10,manual_review,excluir,duvida,incluir,incluir,texto completo
+O233,10.1115/detc2025-168557,manual_review,excluir,duvida,duvida,excluir,resumo
+O235,10.2139/ssrn.7212118,manual_review,excluir,excluir,excluir,excluir,resumo
+O242,10.2139/ssrn.7553449,manual_review,excluir,duvida,incluir,excluir,resumo
+O247,,manual_review,excluir,excluir,excluir,excluir,resumo
+O251,10.1002/ffo2.99,manual_review,duvida,duvida,incluir,incluir,texto completo
+O253,,manual_review,excluir,excluir,excluir,excluir,resumo
+O39,10.24406/publica-3372,include,incluir,incluir,incluir,incluir,resumo
+O51,10.36690/iceaf-2025-132-133,include,incluir,incluir,incluir,incluir,resumo
+O100,10.29064/ijma.1637935,manual_review,excluir,duvida,excluir,excluir,resumo
+O103,,manual_review,excluir,incluir,duvida,excluir,resumo
+O116,,manual_review,excluir,duvida,excluir,excluir,resumo
+O132,,manual_review,excluir,duvida,excluir,excluir,resumo
+O157,,manual_review,excluir,duvida,incluir,excluir,resumo
+O181,10.62311/nesx/rb54ag-978-81-68314-46-7,manual_review,excluir,duvida,excluir,excluir,texto completo
+O190,,manual_review,excluir,excluir,excluir,excluir,resumo
+O198,,manual_review,excluir,duvida,excluir,excluir,resumo
+O207,10.1109/mele.2026.3687533,manual_review,excluir,incluir,excluir,excluir,resumo
+O211,10.2139/ssrn.6674059,manual_review,excluir,duvida,excluir,excluir,texto completo
+O236,10.48550/arxiv.2504.21185,manual_review,excluir,incluir,excluir,excluir,resumo
+O33,10.1002/ffo2.70026,include,incluir,incluir,incluir,incluir,resumo
+O34,,include,incluir,incluir,incluir,incluir,resumo
+O35,10.15421/322421,include,incluir,incluir,incluir,incluir,resumo
+O36,10.1038/s42256-023-00735-0,include,incluir,incluir,incluir,incluir,resumo
+O37,10.1017/pds.2025.10236,include,incluir,incluir,incluir,incluir,resumo
+O38,10.24406/publica-6797,include,excluir,excluir,excluir,excluir,resumo
+O40,,include,excluir,excluir,excluir,excluir,resumo
+O41,10.55041/ijsrem56350,include,incluir,incluir,incluir,incluir,resumo
+O43,10.1007/978-3-032-10849-4_5,include,incluir,incluir,incluir,incluir,resumo
+O44,10.17619/unipb/1-2200,include,incluir,incluir,incluir,incluir,resumo
+O45,10.1016/j.procs.2026.02.071,include,incluir,duvida,incluir,incluir,resumo
+O46,10.2139/ssrn.7174418,include,duvida,incluir,,duvida,resumo
+O48,10.4018/979-8-2600-2178-1.ch002,include,excluir,duvida,duvida,excluir,resumo
+O50,10.24406/publica-4888,include,incluir,incluir,incluir,incluir,resumo
+O52,10.62643/ijerst.2025.v21.n2.pp2991-3000,include,excluir,duvida,incluir,excluir,resumo
+O55,,include,excluir,excluir,excluir,excluir,resumo
+O56,10.55041/ijsrem59562,include,excluir,duvida,excluir,excluir,resumo
+O60,,include,excluir,duvida,excluir,excluir,resumo
+O63,,include,incluir,incluir,,incluir,resumo
+O64,10.2139/ssrn.4760156,include,excluir,excluir,duvida,excluir,resumo
+O68,,include,excluir,excluir,excluir,excluir,resumo
+O69,10.4018/979-8-3373-5052-3.ch002,include,excluir,duvida,incluir,excluir,resumo
+O77,10.5465/amproc.2025.22461symposium,manual_review,excluir,excluir,incluir,excluir,resumo
+O78,10.3390/heritage7030070,manual_review,excluir,incluir,duvida,excluir,resumo
+O81,,manual_review,duvida,excluir,,duvida,resumo
+O85,,manual_review,excluir,excluir,duvida,excluir,resumo
+O87,10.1609/aaai.v35i18.18003,manual_review,excluir,duvida,incluir,excluir,resumo
+O93,10.34726/hss.2025.136722,manual_review,excluir,duvida,incluir,excluir,resumo
+O95,10.1177/1946756719897402,manual_review,excluir,excluir,incluir,excluir,resumo
+O98,,manual_review,excluir,excluir,excluir,excluir,resumo
+O111,,manual_review,incluir,incluir,excluir,incluir,resumo
+O115,10.17619/unipb/1-2673,manual_review,incluir,incluir,incluir,incluir,resumo
+O121,10.48550/arxiv.2512.04287,manual_review,excluir,duvida,duvida,excluir,resumo
+O130,10.62036/isd.2026.140,manual_review,excluir,duvida,duvida,excluir,resumo
+O138,10.2139/ssrn.5458138,manual_review,excluir,duvida,duvida,excluir,resumo
+O139,10.36948/ijfmr.2025.v07i06.63820,manual_review,duvida,duvida,incluir,duvida,resumo
+O143,,manual_review,excluir,duvida,incluir,excluir,resumo
+O154,10.2478/picbe-2025-0325,manual_review,incluir,incluir,duvida,incluir,resumo
+O161,10.36887/2524-0455-2025-1-33,manual_review,excluir,duvida,excluir,excluir,resumo
+O170,10.37301/jmubh.v21i2.29358,manual_review,excluir,duvida,duvida,excluir,resumo
+O175,10.1787/84820cd8-en,manual_review,duvida,duvida,,duvida,resumo
+O192,10.1109/isse70179.2026.11762855,manual_review,excluir,duvida,duvida,excluir,resumo
+O193,,manual_review,excluir,excluir,incluir,excluir,resumo
+O196,,manual_review,excluir,duvida,incluir,excluir,resumo
+O206,10.18653/v1/2024.futured-1.1,manual_review,incluir,duvida,incluir,incluir,resumo
+O212,,manual_review,excluir,duvida,incluir,excluir,resumo
+O215,10.2478/picbe-2025-0345,manual_review,excluir,excluir,duvida,excluir,resumo
+O237,,manual_review,duvida,duvida,duvida,duvida,resumo
+O244,10.3390/foods9040492,manual_review,duvida,duvida,duvida,duvida,resumo
+O254,,manual_review,duvida,duvida,duvida,duvida,resumo
+O255,,manual_review,duvida,duvida,duvida,duvida,resumo
+O258,,manual_review,duvida,duvida,duvida,duvida,resumo
+O259,10.1007/979-8-8688-1163-0_12,manual_review,duvida,duvida,duvida,duvida,resumo
+O47,10.48550/arxiv.2512.01392,include,incluir,incluir,duvida,incluir,resumo
+O57,10.37055/pno/209867,include,excluir,incluir,duvida,excluir,resumo
+O58,10.46281/a7zcns96,include,incluir,incluir,duvida,incluir,resumo
+O59,10.1108/scm-02-2026-0131,include,excluir,incluir,duvida,excluir,resumo
+O61,10.1109/mees61502.2023.10402529,include,incluir,incluir,duvida,incluir,resumo
+O62,10.37075/yb.2023.1.02,include,incluir,incluir,incluir,incluir,resumo
+O65,,include,incluir,incluir,duvida,incluir,resumo
+O66,10.20542/0131-2227-2026-70-8-16-26,include,excluir,duvida,incluir,excluir,resumo
+O71,10.23919/ituk70038.2026.11632465,manual_review,excluir,duvida,excluir,excluir,resumo
+O76,,manual_review,excluir,duvida,excluir,excluir,resumo
+O80,10.1002/9781394352739.ch11,manual_review,excluir,excluir,duvida,excluir,resumo
+O83,,manual_review,excluir,duvida,duvida,excluir,resumo
+O89,10.51699/ijbde.v3i2.3472,manual_review,excluir,duvida,excluir,excluir,resumo
+O91,10.3390/knowledge5030020,manual_review,excluir,excluir,duvida,excluir,resumo
+O92,10.36690/iceaf-2024-29-30,manual_review,excluir,excluir,excluir,excluir,resumo
+O94,10.17323/2500-2597.2024.2.21.30,manual_review,excluir,duvida,excluir,excluir,resumo
+O96,10.1111/brv.13149,manual_review,excluir,duvida,excluir,excluir,resumo
+O97,10.47191/ijmei/v12i5.15,manual_review,excluir,duvida,excluir,excluir,resumo
+O101,,manual_review,excluir,duvida,excluir,excluir,resumo
+O102,10.1080/23311983.2026.2641335,manual_review,excluir,duvida,excluir,excluir,resumo
+O105,,manual_review,excluir,duvida,duvida,excluir,resumo
+O106,10.4108/eai.11-12-2025.2363124,manual_review,excluir,excluir,excluir,excluir,resumo
+O108,,manual_review,excluir,duvida,excluir,excluir,resumo
+O114,https://doi.org/10.36253/fh-2503,manual_review,excluir,duvida,excluir,excluir,resumo
+O117,,manual_review,excluir,excluir,excluir,excluir,resumo
+O118,10.32628/ijsrst25122209,manual_review,excluir,duvida,excluir,excluir,resumo
+O122,10.1007/s44212-025-00099-3,manual_review,excluir,duvida,excluir,excluir,resumo
+O123,10.69968/ijisem.2026v5i36-12,manual_review,excluir,excluir,excluir,excluir,resumo
+O125,10.15680/ijircce.2024.1209047,manual_review,excluir,duvida,excluir,excluir,resumo
+O128,10.37380/jisib.v15i1.3077,manual_review,excluir,excluir,excluir,excluir,resumo
+O131,,manual_review,excluir,duvida,excluir,excluir,resumo
+O135,10.1080/17439884.2022.2095568,manual_review,duvida,incluir,incluir,duvida,resumo
+O137,10.1201/9781998511433-14,manual_review,excluir,duvida,excluir,excluir,resumo
+O144,,manual_review,excluir,duvida,excluir,excluir,resumo
+O145,10.1016/j.techfore.2022.121852,manual_review,excluir,duvida,excluir,excluir,resumo
+O153,,manual_review,duvida,duvida,,duvida,resumo
+O156,,manual_review,excluir,duvida,excluir,excluir,resumo
+O160,10.29333/jisem/8428,manual_review,duvida,duvida,incluir,duvida,resumo
+O164,10.17705/1cais.05833,manual_review,excluir,duvida,duvida,excluir,resumo
+O165,10.18235/0013323,manual_review,excluir,duvida,excluir,excluir,resumo
+O171,,manual_review,excluir,excluir,excluir,excluir,resumo
+O174,,manual_review,excluir,duvida,duvida,excluir,resumo
+O176,10.1109/access.2025.3531222,manual_review,excluir,incluir,duvida,excluir,resumo
+O178,,manual_review,excluir,duvida,duvida,excluir,resumo
+O180,,manual_review,excluir,duvida,duvida,excluir,resumo
+O183,10.3390/jmse13071276,manual_review,duvida,incluir,duvida,duvida,resumo
+O185,10.55041/isjem02906,manual_review,excluir,duvida,excluir,excluir,resumo
+O186,10.68156/s41w5e22,manual_review,excluir,duvida,incluir,excluir,resumo
+O187,10.35774/jee2025.04.620,manual_review,duvida,duvida,,duvida,resumo
+O189,10.60078/2026-vol4-iss2-pp198-203,manual_review,excluir,duvida,excluir,excluir,resumo
+O191,10.1109/icicat68430.2025.11414478,manual_review,excluir,incluir,excluir,excluir,resumo
+O194,10.1080/13678868.2024.2375935,manual_review,excluir,excluir,excluir,excluir,resumo
+O195,,manual_review,excluir,excluir,duvida,excluir,resumo
+O197,10.48550/arxiv.2411.03449,manual_review,excluir,duvida,duvida,excluir,resumo
+O201,,manual_review,excluir,excluir,excluir,excluir,resumo
+O202,,manual_review,excluir,excluir,excluir,excluir,resumo
+O203,10.32329/uad.1868361,manual_review,excluir,excluir,excluir,excluir,resumo
+O210,10.1007/s44163-026-01250-y,manual_review,excluir,excluir,duvida,excluir,resumo
+O214,10.36198/9783838565385,manual_review,excluir,duvida,duvida,excluir,resumo
+O218,10.1080/08941920.2024.2335392,manual_review,excluir,duvida,duvida,excluir,resumo
+O220,10.62311/nesx/rb-978-81-997050-2-9,manual_review,excluir,duvida,excluir,excluir,resumo
+O224,10.61336/jiclt/25-01-34,manual_review,excluir,duvida,excluir,excluir,resumo
+O225,10.71465/ajdsa1065,manual_review,excluir,duvida,duvida,excluir,resumo
+O226,,manual_review,duvida,duvida,excluir,duvida,resumo
+O228,,manual_review,duvida,duvida,,duvida,resumo
+O229,,manual_review,excluir,duvida,excluir,excluir,resumo
+O231,10.3390/info15100600,manual_review,excluir,duvida,duvida,excluir,resumo
+O232,,manual_review,excluir,duvida,incluir,excluir,resumo
+O234,,manual_review,excluir,duvida,duvida,excluir,resumo
+O238,10.1108/9781787568112,manual_review,excluir,duvida,incluir,excluir,resumo
+O239,10.4018/979-8-3373-3648-0.ch010,manual_review,excluir,duvida,duvida,excluir,resumo
+O240,,manual_review,excluir,duvida,duvida,excluir,resumo
+O241,,manual_review,excluir,excluir,excluir,excluir,resumo
+O243,,manual_review,excluir,duvida,excluir,excluir,resumo
+O245,10.1109/dasa63652.2024.10836619,manual_review,excluir,duvida,excluir,excluir,resumo
+O246,10.5334/uproc.91,manual_review,excluir,duvida,excluir,excluir,resumo
+O248,10.18690/um.fov.6.2025,manual_review,excluir,excluir,duvida,excluir,resumo
+O249,,manual_review,excluir,duvida,excluir,excluir,resumo
+O250,,manual_review,duvida,duvida,duvida,duvida,resumo
+O252,,manual_review,excluir,duvida,duvida,excluir,resumo
+O256,10.17605/osf.io/45vc2,manual_review,excluir,duvida,excluir,excluir,resumo
+O257,10.15308/sinteza-2026-379-386,manual_review,duvida,duvida,duvida,duvida,resumo
+O260,,manual_review,excluir,excluir,excluir,excluir,resumo
+O261,10.2139/ssrn.7536025,manual_review,excluir,duvida,excluir,excluir,resumo
+O262,10.5281/zenodo.10245162,manual_review,excluir,excluir,duvida,excluir,resumo
+O263,10.5281/zenodo.18744026,manual_review,duvida,duvida,duvida,duvida,resumo
+O264,,manual_review,excluir,duvida,excluir,excluir,resumo
+O265,10.4324/9781003501466-9,manual_review,duvida,duvida,duvida,duvida,resumo
+O70,10.59350/ea77s-hdq63,manual_review,excluir,duvida,excluir,excluir,resumo
+O74,10.59350/mtep9-gwy69,manual_review,excluir,duvida,excluir,excluir,resumo
+O82,,manual_review,excluir,excluir,excluir,excluir,resumo
+O84,,manual_review,excluir,duvida,excluir,excluir,resumo
+O88,10.3389/frai.2026.1977034,manual_review,excluir,excluir,excluir,excluir,resumo
+O110,10.1080/08956308.2025.2561538,manual_review,excluir,excluir,excluir,excluir,resumo
+O112,,manual_review,excluir,excluir,excluir,excluir,resumo
+O113,10.51731/cjht..29,manual_review,excluir,duvida,excluir,excluir,resumo
+O129,10.34306/att.v5i2sp.343,manual_review,excluir,excluir,excluir,excluir,resumo
+O133,,manual_review,excluir,excluir,,excluir,resumo
+O134,,manual_review,excluir,excluir,excluir,excluir,resumo
+O141,10.26794/2304-022x-2026-16-1-159-168,manual_review,excluir,excluir,excluir,excluir,resumo
+O155,10.1007/s10462-026-11545-2,manual_review,excluir,duvida,excluir,excluir,resumo
+O167,,manual_review,excluir,excluir,excluir,excluir,resumo
+O173,,manual_review,excluir,excluir,excluir,excluir,resumo
+O184,,manual_review,excluir,duvida,excluir,excluir,resumo
+O223,,manual_review,excluir,duvida,excluir,excluir,resumo
+O227,10.4324/9781003390381-16,manual_review,excluir,duvida,duvida,excluir,resumo
