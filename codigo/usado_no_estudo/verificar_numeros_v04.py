@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Recalcula os números do artigo a partir dos CSVs, JSONLs e logs, e compara com o valor que o texto vai usar.
-Uso (na raiz da disciplina): python3 levantamento/verificar_numeros_v03.py"""
+Uso (na raiz da disciplina): python3 levantamento/verificar_numeros_v04.py"""
 import csv, json, random, re
 from collections import Counter
 from pathlib import Path
 from statistics import median
 csv.field_size_limit(10**7)
-L, X, O, D = Path("levantamento"), Path("levantamento/execucoes"), Path("outputs/insumos_artigo_v08"), Path("delphi_sintetico")
+L, X, O, D = Path("levantamento"), Path("levantamento/execucoes"), Path("outputs/insumos_artigo_v09"), Path("delphi_sintetico")
 rd = lambda p: list(csv.DictReader(open(p, encoding="utf-8-sig", newline="")))
 jl = lambda p: [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
 um = lambda d, g: next(iter(sorted((X/d).glob(g))))
@@ -76,15 +76,20 @@ j, g = rd(q/"revisao_snowballing_v02_joao.csv"), rd(q/"revisao_snowballing_v02_p
 n(S, "João e GPT, iguais de 172", sum(x == y for x, y in zip(a, b)), 110, q); n(S, "κ João e GPT", r1(kappa(a, b), 3), 0.422, q); z2 = X/"classificacao_114_v02"; cf, bl = rd(z2/"conferencia_opcao_A_v02_decisaoJoao.csv"), rd(z2/"aceite_em_bloco_v02_aceitoJoao.csv")
 n(S, "classificações: lista das 64 confirmada em conjunto/aceitas em bloco", f"{sum(x['CONFIRMA_(sim/nao)'] == 'sim' for x in cf)}/{len(bl)}", "64/50", z2); n(S, "classificações alteradas pelo João", sum(bool(x["SE_NAO_QUAL_(conforme/divida/indeterminado/nao_aplicavel/fora_do_corpus)"]) for x in cf), 0, z2)
 # síntese
-S = "Síntese"; p = O/"sintese_casos_v09.csv"; s = [x for x in rd(p) if x["grupo"] == "corpus"]; c = Counter(x["veredito"] for x in s)
-n(S, "conforme/dívida/indeterminado/não aplicável", f"{c['conforme']}/{c['divida']}/{c['indeterminado']}/{c['nao_aplicavel']}", "41/18/84/22", p); n(S, "obras com dívida", ";".join(sorted((x["ordem"] for x in s if x["veredito"] == "divida"), key=lambda o: (o[0] == "E", int(o.lstrip("E"))))), "5;29;44;54;67;111;124;146;230;E006;E007;E029;E033;E056;E062;E118;E129;E133", p)
+S = "Síntese"; p = O/"sintese_casos_v10.csv"; s = [x for x in rd(p) if x["grupo"] == "corpus"]; c = Counter(x["veredito"] for x in s)
+n(S, "conforme/dívida/indeterminado/não aplicável", f"{c['conforme']}/{c['divida']}/{c['indeterminado']}/{c['nao_aplicavel']}", "38/18/87/22", p); n(S, "obras com dívida", ";".join(sorted((x["ordem"] for x in s if x["veredito"] == "divida"), key=lambda o: (o[0] == "E", int(o.lstrip("E"))))), "5;29;44;54;67;111;124;146;230;E006;E007;E029;E033;E056;E062;E118;E129;E133", p)
 c = Counter(f for x in s for f in re.findall(r"F\d", x["fases"])); n(S, "obras por fase, F1 a F9", "/".join(str(c[f"F{i}"]) for i in range(1, 10)), "5/55/69/68/9/27/41/12/5", p); c = Counter(x["mecanismo"] for x in s); n(S, "mecanismo ausente/risco/contestação/n.d./ambos", "/".join(str(c[q]) for q in ("ausente", "risco", "contestacao", "nd", "ambos")), "51/55/28/19/12", p)
-for via, f_, e_ in (("busca e auditoria", lambda x: x["origem"] != "snowballing v02", "17/9/22/4"), ("snowballing", lambda x: x["origem"] == "snowballing v02", "24/9/62/18")): c = Counter(x["veredito"] for x in s if f_(x)); n(S, f"conforme/dívida/indeterminado/não aplicável, {via}", f"{c['conforme']}/{c['divida']}/{c['indeterminado']}/{c['nao_aplicavel']}", e_, p)
+for via, f_, e_ in (("busca e auditoria", lambda x: x["origem"] != "snowballing v02", "16/9/23/4"), ("snowballing", lambda x: x["origem"] == "snowballing v02", "22/9/64/18")): c = Counter(x["veredito"] for x in s if f_(x)); n(S, f"conforme/dívida/indeterminado/não aplicável, {via}", f"{c['conforme']}/{c['divida']}/{c['indeterminado']}/{c['nao_aplicavel']}", e_, p)
 c = Counter(x["veredito"] for x in s if x["ordem"] in {y["ordem"] for y in rd(X/"classificacao_114_v02/classificacao_114_proposta_v02.csv") if y["depende_do_desempate"] == "sim"}); n(S, "indeterminadas que dependem do desempate", c["indeterminado"], 23, p)
 k = [x for x in s if x["foco_competencias"] == "s"]; c = Counter(x["veredito"] for x in k); n(S, "foco em competências: total e conforme/dívida/indeterminado", f"{len(k)}: {c['conforme']}/{c['divida']}/{c['indeterminado']}", "14: 3/5/6", p)
-p = O/"mapa_2x2_v09.csv"; m = rd(p); c = Counter(x["delegacao"]+"+"+x["verificacao"] for x in m); n(S, "mapa 2×2: total", len(m), 59, p); n(S, "comp+rob/comp+fra/alta+rob/alta+fra", "/".join(str(c[q]) for q in ("comp+rob", "comp+fra", "alta+rob", "alta+fra")), "13/25/12/9", p)
+p = O/"mapa_2x2_v10.csv"; m = rd(p); c = Counter(x["delegacao"]+"+"+x["verificacao"] for x in m); n(S, "mapa 2×2: total", len(m), 56, p); n(S, "comp+rob/comp+fra/alta+rob/alta+fra", "/".join(str(c[q]) for q in ("comp+rob", "comp+fra", "alta+rob", "alta+fra")), "13/22/12/9", p)
 p = O/"fw_final_v09.csv"; w = rd(p); an = Counter(v for v in {x["no"]: x["ordem_anel"] for x in w}.values()); n(S, "Futures Wheel: nós de 1ª/2ª/3ª ordem", f"{an['1']}/{an['2']}/{an['3']}", "5/11/4", p); n(S, "Futures Wheel: evidências", sum(bool(x["obra_ordem"]) for x in w), 38, p); n(S, "Futures Wheel: obras", len({x["obra_ordem"] for x in w}-{""}), 15, p)
 p = O/"cenarios_2035_v01.csv"; c = Counter(x["cenario"] for x in rd(p) if x["divida"] == "true"); n(S, "fases com dívida em C1/C2/C3/C4 (de 9)", "/".join(str(c[f"C{i}"]) for i in range(1, 5)), "0/0/8/5", p)
+inf = [set(x["nivel_obs"].split(";"))-{"nd", "", "—"} for x in s]; lv = Counter("nd" if not v else min(v) if len(v) == 1 and min(v) in ("1", "2", "3") else "misto" for v in inf); n(S, "nível: n.d./só 1/só 2/só 3/misto", "/".join(str(lv[q]) for q in ("nd", "1", "2", "3", "misto")), "104/13/14/14/20", O/"sintese_casos_v10.csv")
+ve = {x["ordem"]: x["veredito"] for x in s}; c = Counter(x["delegacao"] for x in m if ve[x["obra_ordem"]] == "divida"); n(S, "dívidas em delegação alta/validação humana", f"{c['alta']}/{c['comp']}", "17/1", p)
+c = Counter(x["mecanismo"] for x in s if x["veredito"] == "indeterminado"); n(S, "indeterminadas: ausente/risco/n.d.", f"{c['ausente']}/{c['risco']}/{c['nd']}", "43/30/12", O/"sintese_casos_v10.csv")
+c = Counter(x["mecanismo"] for x in s if x["veredito"] == "divida"); n(S, "dívidas: risco/ausente/outros", f"{c['risco']}/{c['ausente']}/{18-c['risco']-c['ausente']}", "10/7/1", O/"sintese_casos_v10.csv")
+pares = len({(x["no"], x["obra_ordem"]) for x in w if x["obra_ordem"]}); n(S, "Futures Wheel: pares de nó e obra", pares, 36, O/"fw_final_v09.csv")
 # Delphi
 S = "AI Delphi"; lgs = [D/"log_delphi.csv", D/"log_delphi_v02.csv"]; al = [x for q in lgs for x in rd(q)]; n(S, "custo total (US$)", r1(sum(float(x["custo_usd"] or 0) for x in al), 2), 17.23, "delphi_sintetico/log_delphi*.csv"); c = {e: len({x["saida"] for x in rd(lgs[1]) if x["etapa"] == e and x["valido"] == "sim"}) for e in ("R1", "R2", "R2_controle", "R3", "base", "reteste")}
 n(S, "chamadas válidas por etapa, contagem de saídas distintas", "/".join(str(v) for v in c.values()), "72/72/18/72/9/18", lgs[1])
@@ -101,10 +106,11 @@ p = D/"analise/R3_convergencia_v01/mudancas_global.csv"; q = rd(p)[0]; n(S, "R3:
 p = D/"analise/R1_v01/d_reteste_por_familia.csv"; n(S, "reteste idêntico Claude/Gemini/GPT (%)", "/".join(str(r1(float(x["iguais"])*100)) for x in rd(p)), "75.6/69.2/82.1", p)
 n(S, "reteste com diferença de até 1 ponto (%)", "/".join(str(r1(float(x["ate_1"])*100)) for x in rd(p)), "98.7/96.2/97.4", p); p = D/"analise/R2_convergencia_v01/m5_motivo_declarado.csv"; q = {x["motivo"]: int(x["n"]) for x in rd(p) if x["braco"].startswith("com") and x["mudou_real"] == "sim"}; n(S, "motivo declarado de quem mudou: argumento/reconsideração/grupo", f"{q['argumento_novo']}/{q['reconsideracao_propria']}/{q['posicao_do_grupo']}", "185/21/6", p)
 p = D/"analise/R3_v01/m3_decomposicao_variancia.csv"; q = {x["item"]: x for x in rd(p)}; n(S, "variância em F4 pela rigidez e em C1 pela família (%)", f"{float(q['F4']['share_rigidez'])*100:.1f}/{float(q['C1']['share_familia'])*100:.1f}", "64.7/48.3", p)
+q = {x["item"]: x for x in rd(D/"analise/R3_v01/a_consenso_global.csv")}; n(S, "R3: % 1 e 2 em C1/C2", f"{float(q['C1']['p12'])*100:.1f}/{float(q['C2']['p12'])*100:.1f}", "51.4/87.5", D/"analise/R3_v01/a_consenso_global.csv")
 # referências
 b = (O/"refs.bib").read_text(encoding="utf-8"); y = [int(v) for v in re.findall(r"\byear\s*=\s*[{\"]?(\d{4})", b)]; n("Referências", "entradas no refs.bib", len(re.findall(r"^@", b, re.M)), 228, O/"refs.bib"); n("Referências", "de 2017 em diante", sum(v >= 2017 for v in y), 213, O/"refs.bib")
-with open(O/"numeros_artigo_v03.csv", "w", encoding="utf-8", newline="") as h: w = csv.DictWriter(h, fieldnames=list(T[0]), lineterminator="\n"); w.writeheader(); w.writerows(T)
-md = ["# Números do artigo, com valor e arquivo de origem (v02)", "", "Gerado por `levantamento/verificar_numeros_v03.py`. Não editar à mão.", ""]
+with open(O/"numeros_artigo_v04.csv", "w", encoding="utf-8", newline="") as h: w = csv.DictWriter(h, fieldnames=list(T[0]), lineterminator="\n"); w.writeheader(); w.writerows(T)
+md = ["# Números do artigo, com valor e arquivo de origem (v04)", "", "Gerado por `levantamento/verificar_numeros_v04.py`. Não editar à mão.", ""]
 for sec in dict.fromkeys(t["secao"] for t in T): md += [f"## {sec}", "", "| Número | Valor | Situação | Arquivo |", "|---|---|---|---|"] + [f"| {t['numero']} | {t['valor']} | {t['situacao']} | `{t['arquivo']}` |" for t in T if t["secao"] == sec] + [""]
-(O/"numeros_artigo_v03.md").write_text("\n".join(md), encoding="utf-8")
+(O/"numeros_artigo_v04.md").write_text("\n".join(md), encoding="utf-8")
 print(Counter(t["situacao"] for t in T)); [print(t) for t in T if t["situacao"] == "DIVERGE"]

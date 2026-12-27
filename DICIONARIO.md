@@ -11,13 +11,13 @@ Todos os CSVs usam UTF-8 e vírgula. Listas dentro de uma célula são separadas
 - **Fases:** F1 enquadramento; F2 varredura e triagem; F3 detecção de sinais fracos; F4 análise e estruturação; F5 interpretação; F6 geração de cenários; F7 avaliação e priorização; F8 decisão e tradução em ação; F9 comunicação e registro.
 - **Níveis de delegação:** 0, a pessoa executa; 1, a IA sugere e a pessoa decide cada item; 2, a IA executa e a pessoa verifica por amostragem ou exceção; 3, a IA executa sem verificação humana. `nd`: não descrito.
 - **Verificação:** `risco`, conferência contra uma referência; `contestação`, juízo humano que questiona a saída; `ambos`; `ausente`; `não descrito`.
-- **Classificação:** `conforme`; `dívida de coordenação` (delegação acima do teto, ou verificação só de risco em fase de incerteza com dispensa declarada do juízo humano); `indeterminado`; `não aplicável`.
+- **Classificação:** `conforme`; `dívida de coordenação`, quando (i) a delegação passa do teto da fase ou (ii) uma fase de incerteza só tem verificação de risco e a fonte declara dispensar o juízo humano; `indeterminado`; `não aplicável`.
 - **Grupos temáticos:** G1 *skills foresight*; G2 *horizon scanning*, *weak signals* e tendências; G3 cenários, modelagem participativa e Delphi; G4 *workflows* de ciclo completo; G5 revisões, *benchmarks*, *forecasting* computacional e estudos transversais; G6 *technology opportunity discovery*, convergência e previsão com patentes e artigos.
 - **Cenários 2035:** C1 a C4, pela combinação de capacidade agêntica e maturidade da verificação.
 
 ## `dados/corpus`
 
-- `corpus.csv`: uma linha por obra. `base_da_classificacao` diz se a leitura foi do texto completo ou só do resumo. `analise` é a frase que justifica a classificação; `FT` indica texto completo. `chave_bib` liga a obra a `corpus.bib`.
+- `corpus.csv`: uma linha por obra. `base_da_classificacao` diz se a leitura foi do texto completo ou só do resumo. `nivel_observado` segue a ordem das fases; um valor único vale para todas. `condicao_divida` diz qual das duas condições a obra com dívida atende (todas atendem à `i`). `desempate` é `sim` nas 23 obras indeterminadas pelo critério de desempate: fase de incerteza só com verificação de risco, sem dispensa declarada do juízo humano. `analise` é a frase que justifica a classificação; `FT` indica texto completo. `chave_bib` liga a obra a `corpus.bib`.
 - `bibliometria.csv`: ano, veículo, tipo, idioma e citações no OpenAlex (vazio quando não há dado).
 
 ## `dados/matriz`, `cenarios`, `futures_wheel` e `mapa_2x2`
