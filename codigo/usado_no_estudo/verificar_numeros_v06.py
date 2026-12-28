@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Recalcula os números do artigo a partir dos CSVs, JSONLs e logs, e compara com o valor que o texto vai usar.
-Uso (na raiz da disciplina): python3 levantamento/verificar_numeros_v05.py"""
+Uso (na raiz da disciplina): python3 levantamento/verificar_numeros_v06.py"""
 import csv, json, random, re
 from collections import Counter
 from pathlib import Path
@@ -109,8 +109,32 @@ p = D/"analise/R3_v01/m3_decomposicao_variancia.csv"; q = {x["item"]: x for x in
 q = {x["item"]: x for x in rd(D/"analise/R3_v01/a_consenso_global.csv")}; n(S, "R3: % 1 e 2 em C1/C2", f"{float(q['C1']['p12'])*100:.1f}/{float(q['C2']['p12'])*100:.1f}", "51.4/87.5", D/"analise/R3_v01/a_consenso_global.csv")
 # referências
 b = (O/"refs.bib").read_text(encoding="utf-8"); y = [int(v) for v in re.findall(r"\byear\s*=\s*[{\"]?(\d{4})", b)]; n("Referências", "entradas no refs.bib", len(re.findall(r"^@", b, re.M)), 228, O/"refs.bib"); n("Referências", "de 2017 em diante", sum(v >= 2017 for v in y), 213, O/"refs.bib")
-with open(O/"numeros_artigo_v05.csv", "w", encoding="utf-8", newline="") as h: w = csv.DictWriter(h, fieldnames=list(T[0]), lineterminator="\n"); w.writeheader(); w.writerows(T)
-md = ["# Números do artigo, com valor e arquivo de origem (v05)", "", "Gerado por `levantamento/verificar_numeros_v05.py`. Não editar à mão.", ""]
+# texto do artigo: compara o que está escrito com os dados. Até a v05 só os dados eram conferidos, e um 41 antigo ficou na Conclusão
+S = "Texto do artigo"; A = Path("monografia/artigo_v06"); s = [x for x in rd(O/"sintese_casos_v11.csv") if x["grupo"] == "corpus"]
+TX = {q.name: re.sub(r"\s+", " ", q.read_text(encoding="utf-8")) for q in [A/"main.tex", *sorted((A/"secoes").glob("*.tex")), *sorted((A/"tabelas").glob("*.tex"))]}
+V = Counter(x["veredito"] for x in s); comp = [x for x in s if x["foco_competencias"] == "s"]; VC = Counter(x["veredito"] for x in comp); FC = Counter(f for x in comp for f in x["fases"].split(";"))
+des = sum(x["desempate"] == "sim" for x in s); mp = rd(O/"mapa_2x2_v11.csv"); alta = [x for x in mp if x["delegacao"] == "alta"]; txt = sum(x["base"] == "texto completo" for x in rd(O/"extracao_165_v02.csv"))
+risco = sum(x["veredito"] == "divida" and x["mecanismo"] == "risco" for x in s); obras_fw = len({x["obra_ordem"] for x in rd(O/"fw_final_v10.csv")}-{""}); mc = Counter(x["mecanismo"] for x in comp if x["veredito"] == "indeterminado")
+def tx(arq, nome, rx, *esp):
+    a = re.findall(rx, TX[arq]); n(S, f"{arq}: {nome}", " | ".join("/".join(x) if isinstance(x, tuple) else x for x in a) or "não encontrado", "/".join(map(str, esp)), A/arq)
+tx("main.tex", "resumo, conformes/indeterminadas/não aplicáveis/dívidas", r"Do corpus, (\d+) obras são conformes, (\d+) indeterminadas e (\d+) não aplicáveis; (\d+) apresentam", V["conforme"], V["indeterminado"], V["nao_aplicavel"], V["divida"])
+tx("main.tex", "abstract, conformes/indeterminadas/não aplicáveis/dívidas", r"corpus, (\d+) works are conforming, (\d+) undetermined, and (\d+) not applicable; (\d+) carry", V["conforme"], V["indeterminado"], V["nao_aplicavel"], V["divida"])
+tx("resultados.tex", "conformes/dívidas/indeterminadas/não aplicáveis", r"São (\d+) conformes, (\d+) com dívida de coordenação, (\d+) indeterminadas e (\d+) não aplicáveis", V["conforme"], V["divida"], V["indeterminado"], V["nao_aplicavel"])
+tx("resultados.tex", "desempate e divisão alternativa", r"se as (\d+) obras que dependem dele contassem como dívida, a divisão passaria a (\d+), (\d+), (\d+) e (\d+)", des, V["conforme"], V["divida"]+des, V["indeterminado"]-des, V["nao_aplicavel"])
+tx("resultados.tex", "competências, total/conformes/dívidas/indeterminadas", r"pequena: (\d+) das 165 obras, das quais (\d+) são conformes, (\d+) têm dívida e (\d+) são indeterminadas", len(comp), VC["conforme"], VC["divida"], VC["indeterminado"])
+n(S, "competências, obras em F4/F7/F3/F5/F1/F9", "/".join(str(FC[f]) for f in ("F4", "F7", "F3", "F5", "F1", "F9")), "7/7/1/1/0/0", O/"sintese_casos_v11.csv"); n(S, "competências, indeterminadas sem verificação/só risco/ambos", f"{mc['ausente']}/{mc['risco']}/{mc['ambos']}", "5/1/1", O/"sintese_casos_v11.csv")
+tx("resultados.tex", "mapa, dívidas entre as de delegação alta", r"no apêndice\), as (\d+) dívidas estão entre as (\d+) obras", V["divida"], len(alta))
+tx("resultados.tex", "obras da Futures Wheel", r"apoiam-se em (\d+) obras", obras_fw)
+tx("apendices.tex", "mapa, total", r"posiciona as (\d+) obras", len(mp)); tx("apendices.tex", "legenda do mapa", r"Mapa 2\$\\times\$2 das (\d+) obras", len(mp))
+tx("metodologia.tex", "desempate", r"alcança (\d+) obras, identificadas", des); tx("discussao.tex", "desempate", r"as (\d+) obras do desempate", des)
+tx("discussao.tex", "indeterminadas", r"As (\d+) indeterminadas", V["indeterminado"]); tx("discussao.tex", "base no resumo", r"Em (\d+) das 165 obras, a classificação usou só o resumo", 165-txt)
+tx("conclusao.tex", "conformes/dívidas", r"165 obras, (\d+) foram classificadas como conformes e (\d+) como portadoras", V["conforme"], V["divida"]); tx("conclusao.tex", "indeterminadas", r"maior grupo, com (\d+),", V["indeterminado"])
+tx("tab_fw.tex", "dívidas só com verificação de risco", r"\((\d+) das (\d+) dívidas", risco, V["divida"])
+# números de versões anteriores que não podem reaparecer
+velho = r"\b(?:41|38) (?:obras )?(?:são |foram classificadas como )?conformes|\b18 (?:com dívida|dívidas)|\b87 (?:obras|indeterminadas)|com 87,|\b23 obras|\b5[69] obras (?:conformes|posic)|\b(?:41|38) works|87 undetermined|\b18 carry"
+n(S, "números de versões anteriores no texto", "; ".join(f"{k}: {m}" for k, v in TX.items() for m in re.findall(velho, v)) or "nenhum", "nenhum", A)
+with open(O/"numeros_artigo_v06.csv", "w", encoding="utf-8", newline="") as h: w = csv.DictWriter(h, fieldnames=list(T[0]), lineterminator="\n"); w.writeheader(); w.writerows(T)
+md = ["# Números do artigo, com valor e arquivo de origem (v06)", "", "Gerado por `levantamento/verificar_numeros_v06.py`. Não editar à mão.", ""]
 for sec in dict.fromkeys(t["secao"] for t in T): md += [f"## {sec}", "", "| Número | Valor | Situação | Arquivo |", "|---|---|---|---|"] + [f"| {t['numero']} | {t['valor']} | {t['situacao']} | `{t['arquivo']}` |" for t in T if t["secao"] == sec] + [""]
-(O/"numeros_artigo_v05.md").write_text("\n".join(md), encoding="utf-8")
+(O/"numeros_artigo_v06.md").write_text("\n".join(md), encoding="utf-8")
 print(Counter(t["situacao"] for t in T)); [print(t) for t in T if t["situacao"] == "DIVERGE"]

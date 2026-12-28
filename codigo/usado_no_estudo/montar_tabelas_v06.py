@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Tabelas, mapa 2x2 e Futures Wheel da v05 que dependem da classificação (insumos v10). Parte das tabelas da v04.
-As tabelas do Delphi, da auditoria e dos cenários não mudam; as demais são ajustadas à mão em artigo_v05/tabelas.
-Rodar por último: a coluna Ref. do anexo e citada_no_artigo são lidas do texto da v05.
-Uso (na raiz da disciplina): python3 levantamento/montar_tabelas_v05.py"""
+"""Tabelas, mapa 2x2 e Futures Wheel da v06 que dependem da classificação (insumos v10). Parte das tabelas da v04.
+As tabelas do Delphi, da auditoria e dos cenários não mudam; as demais são ajustadas à mão em artigo_v06/tabelas.
+Rodar por último: a coluna Ref. do anexo e citada_no_artigo são lidas do texto da v06.
+Uso (na raiz da disciplina): python3 levantamento/montar_tabelas_v06.py"""
 import re
 import shutil
 import textwrap
@@ -16,9 +16,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 I = Path("outputs/insumos_artigo_v10")
-V4, V5 = Path("monografia/artigo_v04/tabelas"), Path("monografia/artigo_v05/tabelas")
-FIG = Path("monografia/artigo_v05/figuras")
-CAB = "% Gerada por levantamento/montar_tabelas_v05.py\n"
+V4, V5 = Path("monografia/artigo_v04/tabelas"), Path("monografia/artigo_v06/tabelas")
+FIG = Path("monografia/artigo_v06/figuras")
+CAB = "% Gerada por levantamento/montar_tabelas_v06.py\n"
 FASES = [f"F{i}" for i in range(1, 10)]
 VEREDITOS = ["conforme", "divida", "indeterminado", "nao_aplicavel"]
 
