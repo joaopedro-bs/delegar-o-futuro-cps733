@@ -7,7 +7,7 @@ authors:
     given-names: "João Pedro"
     affiliation: "PESC/COPPE, Universidade Federal do Rio de Janeiro"
 date-released: 2026-12-28
-version: "1.1"
+version: "1.2"
 repository-code: "https://github.com/joaopedro-bs/delegar-o-futuro-cps733"
 license:
   - CC-BY-4.0

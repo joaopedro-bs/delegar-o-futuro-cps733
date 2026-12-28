@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Tabelas, mapa 2x2 e Futures Wheel da v06 que dependem da classificação (insumos v10). Parte das tabelas da v04.
-As tabelas do Delphi, da auditoria e dos cenários não mudam; as demais são ajustadas à mão em artigo_v06/tabelas.
-Rodar por último: a coluna Ref. do anexo e citada_no_artigo são lidas do texto da v06.
-Uso (na raiz da disciplina): python3 levantamento/montar_tabelas_v06.py"""
+"""Tabelas, mapa 2x2 e Futures Wheel da v07 que dependem da classificação (insumos v11). Parte das tabelas da v04.
+As tabelas do Delphi e da auditoria não mudam; as demais são ajustadas à mão em artigo_v07/tabelas.
+Rodar por último: a coluna Ref. do anexo e citada_no_artigo são lidas do texto da v07.
+Uso (na raiz da disciplina): python3 levantamento/montar_tabelas_v07.py"""
 import re
 import shutil
 import textwrap
@@ -15,10 +15,10 @@ import polars as pl
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-I = Path("outputs/insumos_artigo_v10")
-V4, V5 = Path("monografia/artigo_v04/tabelas"), Path("monografia/artigo_v06/tabelas")
-FIG = Path("monografia/artigo_v06/figuras")
-CAB = "% Gerada por levantamento/montar_tabelas_v06.py\n"
+I = Path("outputs/insumos_artigo_v11")
+V4, V5 = Path("monografia/artigo_v04/tabelas"), Path("monografia/artigo_v07/tabelas")
+FIG = Path("monografia/artigo_v07/figuras")
+CAB = "% Gerada por levantamento/montar_tabelas_v07.py\n"
 FASES = [f"F{i}" for i in range(1, 10)]
 VEREDITOS = ["conforme", "divida", "indeterminado", "nao_aplicavel"]
 
@@ -32,7 +32,7 @@ def troca(t, a, b):
     return t.replace(a, b)
 
 
-co = ler(I / "sintese_casos_v11.csv").filter(pl.col("grupo") == "corpus")
+co = ler(I / "sintese_casos_v12.csv").filter(pl.col("grupo") == "corpus")
 S = {r["ordem"]: r for r in co.iter_rows(named=True)}
 TEXTO = set(ler(I / "extracao_165_v02.csv").filter(pl.col("base") == "texto completo")["ordem"])
 assert len(S) == 165
@@ -124,10 +124,10 @@ for x in ler(E1 / "anexo_corpus_165_v01.csv").iter_rows(named=True):
                        "citada_no_artigo": "sim" if o in citadas else "não", "leitura_integral": "sim" if r["leitura_integral"] else "não",
                        "ressalva_da_leitura": r["ressalva_da_leitura"]})
 assert len(linhas) == 165
-pl.DataFrame(linhas).write_csv(I / "anexo_corpus_165_v03.csv")
+pl.DataFrame(linhas).write_csv(I / "anexo_corpus_165_v04.csv")
 shutil.copyfile(E1 / "refs_corpus_anexo.bib", I / "refs_corpus_anexo.bib")
 (I / "figuras").mkdir(exist_ok=True)
-for n in ("bibliometria", "cenarios_2035", "delphi", "prisma"):
+for n in ("bibliometria", "delphi", "prisma"):
     shutil.copyfile(f"outputs/insumos_artigo_v09/figuras/fig_{n}.png", I / f"figuras/fig_{n}.png")
 
 # 7. Fig. 3 (mapa 2x2) com os IDs do anexo
@@ -208,3 +208,50 @@ for n, x in L.items():
            bbox=dict(boxstyle="round,pad=.35", fc={"C": "#1f4e79", "1": "#b9cde0", "2": "white", "T": "#f2f2f2"}[k], ec="black", lw=.6, ls="--" if k == "T" else "-"))
 f.savefig(FIG / "fig_futures_wheel.pdf", bbox_inches="tight", pad_inches=.02)
 f.savefig(I / "figuras/fig_futures_wheel.png", dpi=300, bbox_inches="tight", pad_inches=.02)
+plt.close("all")
+
+# 9. Cenários 2035: tabela e figura, com nível, teto e dívida na mesma unidade (juízo principal da fase)
+z = ler(I / "cenarios_2035_v02.csv")
+CEN = {c: list(z.filter(pl.col("cenario") == c).iter_rows(named=True)) for c in ("C1", "C2", "C3", "C4")}
+SUB = "nivel_3_em_subtarefa_mecanica"
+HIP = "divida_se_nivel_3_so_em_subtarefa"
+blocos = []
+for c, r in CEN.items():
+    assert [x["fase"] for x in r] == FASES and all((int(x["nivel_provavel"]) > int(x["teto"])) == (x["divida"] == "true") for x in r)
+    d = [x["fase"] + (r"$^\dagger$" if x[HIP] == "false" else "") for x in r if x["divida"] == "true"]
+    blocos.append(" & ".join([f"{c}. {r[0]['nome']}", r[0]["capacidade_agentica"], r[0]["maturidade_verificacao"], "provável", *[x["nivel_provavel"] for x in r], ", ".join(d) or "nenhuma"]) + " \\\\\n"
+                  + " & ".join(["", "", "", "teto", *[x["teto"] + ("*" if x[SUB] == "admitido" else "") for x in r], ""]) + " \\\\")
+t = (V4 / "tab_cenarios.tex").read_text(encoding="utf-8")
+ini, fim = t.index("\\begin{table*}"), t.index("\\midrule\n") + len("\\midrule\n")
+nota = (r"Dívida: nível provável acima do teto, ambos referidos ao juízo principal da fase. Com verificação madura, o teto de F3 sobe para 2, porque a parte recorrente da fase ganha referência. "
+        r"*: a verificação madura dá acesso à conferência automática completa que o nível 3 exige, mas só em subtarefa mecânica e reversível; o teto da fase continua em 2. "
+        r"$^\dagger$: não teria dívida se o nível 3 ficasse restrito a essas subtarefas (não se aplica a C3, sem essa conferência); C4 passaria de 8 para 5 fases. O nível provável é premissa do estudo.")
+(V5 / "tab_cenarios.tex").write_text(CAB + t[ini:fim] + "\n\\midrule\n".join(blocos) + "\n\\bottomrule\n\\end{tabular}\n\\par\\vspace{2pt}\\parbox{\\linewidth}{\\scriptsize " + nota + "}\n\\end{table*}\n", encoding="utf-8")
+
+plt.rcParams.update({"font.size": 7.5, "hatch.linewidth": .5})
+f, a = plt.subplots(figsize=(7.16, 3.6))
+f.subplots_adjust(0, 0, 1, 1)
+a.set_xlim(0, 200)
+a.set_ylim(0, 100)
+a.axis("off")
+fundo = dict(fc="white", ec="none", pad=1.6)
+for c, (x, y) in {"C1": (6, 7), "C2": (6, 54), "C3": (104, 7), "C4": (104, 54)}.items():
+    r = CEN[c]
+    n, h = (sum(q[k] == "true" for q in r) for k in ("divida", HIP))
+    a.add_patch(plt.Rectangle((x, y), 96, 45, fc="white", ec="black", lw=.7))
+    a.text(x + 48, y + 40.5, f"{c}. {r[0]['nome']}: dívida em {n} de 9 fases" + (f" ({h} na hipótese†)" if h != n else ""), ha="center", va="center", fontsize=8, fontweight="bold")
+    for i, q in enumerate(r):
+        d, s = q["divida"] == "true", q["divida"] == "true" and q[HIP] == "false"
+        xx = x + 9.5 + 9.5 * i
+        a.add_patch(plt.Rectangle((xx, y + 7), 8.6, 22, fc="#f2f2f2" if s else "#d9d9d9" if d else "white", ec="black", hatch="...." if s else "////" if d else None, lw=.5))
+        a.text(xx + 4.3, y + 33, q["fase"] + ("†" if s else ""), ha="center", va="center")
+        a.text(xx + 4.3, y + 22.5, q["nivel_provavel"], ha="center", va="center", fontsize=9.5, fontweight="bold", bbox=fundo)
+        a.text(xx + 4.3, y + 12, q["teto"] + ("*" if q[SUB] == "admitido" else ""), ha="center", va="center", bbox=fundo)
+    a.text(x + 5, y + 22.5, "prov.", ha="center", va="center", fontsize=7, style="italic")
+    a.text(x + 5, y + 12, "teto", ha="center", va="center", fontsize=7, style="italic")
+a.annotate("", xy=(200, 3), xytext=(6, 3), arrowprops=ar)
+a.text(103, -.6, "capacidade agêntica", ha="center", va="center")
+a.annotate("", xy=(3, 99), xytext=(3, 7), arrowprops=ar)
+a.text(-.5, 53, "maturidade da verificação e da proveniência", rotation=90, ha="center", va="center")
+f.savefig(FIG / "fig_cenarios_2035.pdf", bbox_inches="tight", pad_inches=.02)
+f.savefig(I / "figuras/fig_cenarios_2035.png", dpi=300, bbox_inches="tight", pad_inches=.02)

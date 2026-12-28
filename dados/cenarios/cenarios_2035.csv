@@ -1,37 +1,37 @@
-cenario,nome,capacidade_agentica,maturidade_verificacao,fase,fase_nome,nivel_provavel,nivel_admissivel,divida
-C1,Assistente vigiado,baixa,baixa,F1,Enquadramento,1,1,false
-C1,Assistente vigiado,baixa,baixa,F2,Varredura,2,2,false
-C1,Assistente vigiado,baixa,baixa,F3,Sinais fracos,1,1,false
-C1,Assistente vigiado,baixa,baixa,F4,Análise,2,2,false
-C1,Assistente vigiado,baixa,baixa,F5,Interpretação,1,1,false
-C1,Assistente vigiado,baixa,baixa,F6,Cenários,1,1,false
-C1,Assistente vigiado,baixa,baixa,F7,Priorização,1,1,false
-C1,Assistente vigiado,baixa,baixa,F8,Decisão,0,0,false
-C1,Assistente vigiado,baixa,baixa,F9,Comunicação,2,2,false
-C2,Verificação à frente,baixa,alta,F1,Enquadramento,1,1,false
-C2,Verificação à frente,baixa,alta,F2,Varredura,2,2,false
-C2,Verificação à frente,baixa,alta,F3,Sinais fracos,1,2,false
-C2,Verificação à frente,baixa,alta,F4,Análise,2,2,false
-C2,Verificação à frente,baixa,alta,F5,Interpretação,1,1,false
-C2,Verificação à frente,baixa,alta,F6,Cenários,1,1,false
-C2,Verificação à frente,baixa,alta,F7,Priorização,1,1,false
-C2,Verificação à frente,baixa,alta,F8,Decisão,0,0,false
-C2,Verificação à frente,baixa,alta,F9,Comunicação,2,2,false
-C3,Delegação a descoberto,alta,baixa,F1,Enquadramento,1,1,false
-C3,Delegação a descoberto,alta,baixa,F2,Varredura,3,2,true
-C3,Delegação a descoberto,alta,baixa,F3,Sinais fracos,3,1,true
-C3,Delegação a descoberto,alta,baixa,F4,Análise,3,2,true
-C3,Delegação a descoberto,alta,baixa,F5,Interpretação,2,1,true
-C3,Delegação a descoberto,alta,baixa,F6,Cenários,2,1,true
-C3,Delegação a descoberto,alta,baixa,F7,Priorização,2,1,true
-C3,Delegação a descoberto,alta,baixa,F8,Decisão,1,0,true
-C3,Delegação a descoberto,alta,baixa,F9,Comunicação,3,2,true
-C4,Delegação calibrada,alta,alta,F1,Enquadramento,1,1,false
-C4,Delegação calibrada,alta,alta,F2,Varredura,3,2,false
-C4,Delegação calibrada,alta,alta,F3,Sinais fracos,3,2,true
-C4,Delegação calibrada,alta,alta,F4,Análise,3,2,false
-C4,Delegação calibrada,alta,alta,F5,Interpretação,2,1,true
-C4,Delegação calibrada,alta,alta,F6,Cenários,2,1,true
-C4,Delegação calibrada,alta,alta,F7,Priorização,2,1,true
-C4,Delegação calibrada,alta,alta,F8,Decisão,1,0,true
-C4,Delegação calibrada,alta,alta,F9,Comunicação,3,2,false
+cenario,nome,capacidade_agentica,maturidade_verificacao,fase,fase_nome,nivel_provavel,teto,divida,nivel_3_em_subtarefa_mecanica,divida_se_nivel_3_so_em_subtarefa
+C1,Assistente vigiado,baixa,baixa,F1,Enquadramento,1,1,false,não,false
+C1,Assistente vigiado,baixa,baixa,F2,Varredura,2,2,false,não,false
+C1,Assistente vigiado,baixa,baixa,F3,Sinais fracos,1,1,false,não,false
+C1,Assistente vigiado,baixa,baixa,F4,Análise,2,2,false,não,false
+C1,Assistente vigiado,baixa,baixa,F5,Interpretação,1,1,false,não,false
+C1,Assistente vigiado,baixa,baixa,F6,Cenários,1,1,false,não,false
+C1,Assistente vigiado,baixa,baixa,F7,Priorização,1,1,false,não,false
+C1,Assistente vigiado,baixa,baixa,F8,Decisão,0,0,false,não,false
+C1,Assistente vigiado,baixa,baixa,F9,Comunicação,2,2,false,não,false
+C2,Verificação à frente,baixa,alta,F1,Enquadramento,1,1,false,não,false
+C2,Verificação à frente,baixa,alta,F2,Varredura,2,2,false,admitido,false
+C2,Verificação à frente,baixa,alta,F3,Sinais fracos,1,2,false,não,false
+C2,Verificação à frente,baixa,alta,F4,Análise,2,2,false,admitido,false
+C2,Verificação à frente,baixa,alta,F5,Interpretação,1,1,false,não,false
+C2,Verificação à frente,baixa,alta,F6,Cenários,1,1,false,não,false
+C2,Verificação à frente,baixa,alta,F7,Priorização,1,1,false,não,false
+C2,Verificação à frente,baixa,alta,F8,Decisão,0,0,false,não,false
+C2,Verificação à frente,baixa,alta,F9,Comunicação,2,2,false,admitido,false
+C3,Delegação a descoberto,alta,baixa,F1,Enquadramento,1,1,false,não,false
+C3,Delegação a descoberto,alta,baixa,F2,Varredura,3,2,true,não,true
+C3,Delegação a descoberto,alta,baixa,F3,Sinais fracos,3,1,true,não,true
+C3,Delegação a descoberto,alta,baixa,F4,Análise,3,2,true,não,true
+C3,Delegação a descoberto,alta,baixa,F5,Interpretação,2,1,true,não,true
+C3,Delegação a descoberto,alta,baixa,F6,Cenários,2,1,true,não,true
+C3,Delegação a descoberto,alta,baixa,F7,Priorização,2,1,true,não,true
+C3,Delegação a descoberto,alta,baixa,F8,Decisão,1,0,true,não,true
+C3,Delegação a descoberto,alta,baixa,F9,Comunicação,3,2,true,não,true
+C4,Delegação calibrada,alta,alta,F1,Enquadramento,1,1,false,não,false
+C4,Delegação calibrada,alta,alta,F2,Varredura,3,2,true,admitido,false
+C4,Delegação calibrada,alta,alta,F3,Sinais fracos,3,2,true,não,true
+C4,Delegação calibrada,alta,alta,F4,Análise,3,2,true,admitido,false
+C4,Delegação calibrada,alta,alta,F5,Interpretação,2,1,true,não,true
+C4,Delegação calibrada,alta,alta,F6,Cenários,2,1,true,não,true
+C4,Delegação calibrada,alta,alta,F7,Priorização,2,1,true,não,true
+C4,Delegação calibrada,alta,alta,F8,Decisão,1,0,true,não,true
+C4,Delegação calibrada,alta,alta,F9,Comunicação,3,2,true,admitido,false

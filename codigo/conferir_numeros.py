@@ -76,8 +76,17 @@ m = ler(D / "mapa_2x2" / "mapa_2x2.csv")
 linha("mapa 2x2", f"{len(m)} obras; " + ", ".join(f"{k[0]}+{k[1]} {n}" for k, n in sorted(Counter((x['delegacao'], x['verificacao']) for x in m).items())))
 
 print("Cenários e Futures Wheel")
-z = Counter(x["cenario"] for x in ler(D / "cenarios" / "cenarios_2035.csv") if x["divida"] == "true")
-linha("fases com dívida, de 9", ", ".join(f"C{i} {z[f'C{i}']}" for i in range(1, 5)))
+cen = ler(D / "cenarios" / "cenarios_2035.csv")
+acima = [x for x in cen if int(x["nivel_provavel"]) > int(x["teto"])]
+restrito = [x for x in acima if not (x["nivel_3_em_subtarefa_mecanica"] == "admitido" and x["nivel_provavel"] == "3")]
+for nome, regs in (("fases com dívida, de 9", acima), ("o mesmo, com o nível 3 só em subtarefas mecânicas", restrito)):
+    z = Counter(x["cenario"] for x in regs)
+    linha(nome, ", ".join(f"C{i} {z[f'C{i}']}" for i in range(1, 5)))
+colunas = all((x["divida"] == "true") == (x in acima) and (x["divida_se_nivel_3_so_em_subtarefa"] == "true") == (x in restrito) for x in cen)
+linha("colunas de dívida iguais ao recálculo", "sim" if colunas else "não")
+matriz = {x["fase_id"]: int(x["nivel_admissivel"]) for x in ler(D / "matriz" / "matriz_delegacao.csv")}
+muda = [f"{x['cenario']} {x['fase']} ({matriz[x['fase']]} para {x['teto']})" for x in cen if int(x["teto"]) != matriz[x["fase"]]]
+linha("tetos diferentes dos da matriz", ", ".join(muda) or "nenhum")
 w = ler(D / "futures_wheel" / "futures_wheel.csv")
 nos = Counter({x["no"]: x["ordem_anel"] for x in w}.values())
 linha("nós de 1ª, 2ª e 3ª ordem", f"{nos['1']}, {nos['2']}, {nos['3']}; evidências {sum(bool(x['obra_id']) for x in w)}")

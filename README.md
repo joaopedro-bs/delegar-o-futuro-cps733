@@ -36,7 +36,7 @@ python3 analisar_delphi_v03.py R2 R3
 
 Os arquivos `rodar_delphi_*.py` fazem chamadas pagas às APIs e exigem chaves próprias.
 
-Os *scripts* em `codigo/usado_no_estudo` documentam o procedimento, mas não rodam aqui: leem resumos e planilhas que não podem ser redistribuídos, e parte deles depende de um *pipeline* de triagem mantido em outro repositório. Neles, só os caminhos de pastas locais foram alterados.
+Os *scripts* em `codigo/usado_no_estudo` documentam o procedimento, mas não rodam aqui: leem resumos e planilhas que não podem ser redistribuídos, e parte deles depende de um *pipeline* de triagem mantido em outro repositório. Neles, só os caminhos de pastas locais foram alterados. Nos cenários, `montar_insumos_v11.py` substitui a regra de dívida de `montar_cenarios_2035_v01.py`, e `montar_tabelas_v07.py` gera a figura no lugar de `figuras_ieee_v03.py`.
 
 ## O que não está aqui, e por quê
 

@@ -23,7 +23,7 @@ Todos os CSVs usam UTF-8 e vírgula. Listas dentro de uma célula são separadas
 ## `dados/matriz`, `cenarios`, `futures_wheel` e `mapa_2x2`
 
 - `matriz_delegacao.csv`: por fase, condição (risco ou incerteza), teto (`nivel_admissivel`), mecanismo e obras de apoio. A versão `v02` é a que os painelistas do Delphi viram.
-- `cenarios_2035.csv`: por cenário e fase, nível provável, teto e se há dívida.
+- `cenarios_2035.csv`: por cenário e fase. `nivel_provavel` (premissa do estudo) e `teto` se referem ao juízo principal da fase, e `divida` é `true` quando o primeiro passa do segundo. Em C1 e C3, o teto é o da matriz; em C2 e C4, com verificação madura, só o de F3 muda, de 1 para 2. `nivel_3_em_subtarefa_mecanica` diz se o nível 3 é admitido em subtarefas mecânicas e reversíveis da fase, sem mudar o teto dela. `divida_se_nivel_3_so_em_subtarefa` refaz a conta na hipótese de o nível 3 ficar restrito a essas subtarefas: C4 passa de 8 para 5 fases com dívida.
 - `futures_wheel.csv`: um registro por par nó e obra. `ordem_anel` é a ordem da consequência; `pai` é o nó de origem.
 - `mapa_2x2.csv`: `delegacao` é `comp` (a pessoa decide ou valida) ou `alta`; `verificacao` é `rob` (com procedimento) ou `fra` (frágil).
 
