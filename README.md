@@ -46,7 +46,7 @@ Os *scripts* em `codigo/usado_no_estudo` documentam o procedimento, mas não rod
 
 ## Limites a considerar no reuso
 
-- A classificação das obras apoia-se no texto completo em 12 casos e só no resumo em 153.
+- A classificação das obras apoia-se no texto completo em 15 casos e só no resumo em 150. Outras 18 obras foram lidas por inteiro depois, sem recodificação; as ressalvas estão na coluna `ressalva_da_leitura` de `dados/corpus/corpus.csv`.
 - A classificação foi proposta por um modelo de linguagem (Claude) e aceita pelo autor; não há segunda classificação independente.
 - Os painelistas do Delphi são modelos de linguagem. Nenhum especialista humano participou, e o painel não valida a matriz nem os cenários.
 - A validação cega e a auditoria dos excluídos cobrem a busca nas bases, não o *snowballing*.

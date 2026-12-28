@@ -17,7 +17,7 @@ Todos os CSVs usam UTF-8 e vírgula. Listas dentro de uma célula são separadas
 
 ## `dados/corpus`
 
-- `corpus.csv`: uma linha por obra. `base_da_classificacao` diz se a leitura foi do texto completo ou só do resumo. `nivel_observado` segue a ordem das fases; um valor único vale para todas. `condicao_divida` diz qual das duas condições a obra com dívida atende (todas atendem à `i`). `desempate` é `sim` nas 23 obras indeterminadas pelo critério de desempate: fase de incerteza só com verificação de risco, sem dispensa declarada do juízo humano. `analise` é a frase que justifica a classificação; `FT` indica texto completo. `chave_bib` liga a obra a `corpus.bib`.
+- `corpus.csv`: uma linha por obra. `base_da_classificacao` diz se a leitura foi do texto completo ou só do resumo. `nivel_observado` segue a ordem das fases; um valor único vale para todas. `condicao_divida` diz qual das duas condições a obra com dívida atende (todas atendem à `i`). `desempate` é `sim` nas obras indeterminadas pelo critério de desempate: fase de incerteza só com verificação de risco, sem dispensa declarada do juízo humano. `leitura_integral` marca as obras lidas por inteiro, antes ou depois da classificação, e `ressalva_da_leitura` registra o que essa leitura acrescenta ou questiona sem mudar a classificação. `analise` é a frase que justifica a classificação; `FT` ou "texto completo" indica que ela se apoia no texto completo. `chave_bib` liga a obra a `corpus.bib`.
 - `bibliometria.csv`: ano, veículo, tipo, idioma e citações no OpenAlex (vazio quando não há dado).
 
 ## `dados/matriz`, `cenarios`, `futures_wheel` e `mapa_2x2`

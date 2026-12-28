@@ -1,11 +1,11 @@
 no,ordem_anel,pai,rotulo,obra_id,base_da_obra
-N1,1,C,Ampliação de cobertura e do volume gerado,O1,resumo
+N1,1,C,Ampliação de cobertura e do volume gerado,O1,texto completo
 N1,1,C,Ampliação de cobertura e do volume gerado,O18,texto completo
 N1,1,C,Ampliação de cobertura e do volume gerado,O217,texto completo
-N2,1,C,"Redução do esforço humano em varredura, triagem e modelagem",O23,resumo
-N2,1,C,"Redução do esforço humano em varredura, triagem e modelagem",O44,resumo
+N2,1,C,"Redução do esforço humano em varredura, triagem e modelagem",O23,texto completo
+N2,1,C,"Redução do esforço humano em varredura, triagem e modelagem",O44,texto completo
 N2,1,C,"Redução do esforço humano em varredura, triagem e modelagem",O230,texto completo
-N3,1,C,"Deslocamento do papel humano: de executor a validador, orquestrador e sintetizador",O19,resumo
+N3,1,C,"Deslocamento do papel humano: de executor a validador, orquestrador e sintetizador",O19,texto completo
 N3,1,C,"Deslocamento do papel humano: de executor a validador, orquestrador e sintetizador",O18,texto completo
 N3,1,C,"Deslocamento do papel humano: de executor a validador, orquestrador e sintetizador",O217,texto completo
 N3,1,C,"Deslocamento do papel humano: de executor a validador, orquestrador e sintetizador",O251,texto completo
@@ -13,31 +13,29 @@ N4,1,C,Demanda por mecanismos explícitos de verificação,O11,texto completo
 N4,1,C,Demanda por mecanismos explícitos de verificação,O146,texto completo
 N4,1,C,Demanda por mecanismos explícitos de verificação,O177,texto completo
 N4,1,C,Demanda por mecanismos explícitos de verificação,O217,texto completo
-N4,1,C,Demanda por mecanismos explícitos de verificação,O53,resumo
-N4,1,C,Demanda por mecanismos explícitos de verificação,O1,resumo
+N4,1,C,Demanda por mecanismos explícitos de verificação,O1,texto completo
 N4,1,C,Demanda por mecanismos explícitos de verificação,O42,texto completo
-N5,1,C,Qualidade e viés das saídas da IA,O1,resumo
-N5,1,C,Qualidade e viés das saídas da IA,O53,resumo
+N5,1,C,Qualidade e viés das saídas da IA,O1,texto completo
+N5,1,C,Qualidade e viés das saídas da IA,O53,texto completo
 N5,1,C,Qualidade e viés das saídas da IA,O251,texto completo
-N5,1,C,Qualidade e viés das saídas da IA,O29,resumo
 N1a,2,N1,"Mais cenários, mas não mais diversidade de futuros (80% citam tecnologia; 61% tecno-otimistas)",O18,texto completo
 N1a,2,N1,"Mais cenários, mas não mais diversidade de futuros (80% citam tecnologia; 61% tecno-otimistas)",O18,texto completo
-N1b,2,N1,"Agentes geram consequências mais sistêmicas; especialistas, riscos menos sistêmicos e mais prováveis",O1,resumo
-N2a,2,N2,Ganho de esforço apenas teórico ou preliminar (≈65% a 95% de recall; experimentos em andamento),O23,resumo
-N2a,2,N2,Ganho de esforço apenas teórico ou preliminar (≈65% a 95% de recall; experimentos em andamento),O230,texto completo
+N1b,2,N1,"Agentes geram consequências mais sistêmicas; especialistas, menos riscos e menos sistêmicos",O1,texto completo
+N2a,2,N2,Ganho de esforço apenas teórico ou preliminar (redução teórica de cerca de 65% com 95% de recall; 20% com critério de parada),O23,texto completo
+N2a,2,N2,Ganho de esforço apenas teórico ou preliminar (redução teórica de cerca de 65% com 95% de recall; 20% com critério de parada),O230,texto completo
 N3a,2,N3,O trabalho decisivo migra para a síntese,O18,texto completo
-N3b,2,N3,"Novas competências epistêmicas do futurista (letramento em dados, engenharia de prompts)",O19,resumo
+N3b,2,N3,"Novas competências epistêmicas do futurista (letramento em dados, engenharia de prompts)",O19,texto completo
 N4a,2,N4,"A referência de verificação é frágil: sem verdade-terreno, verdade-terreno de um só especialista, convergência interna",O177,texto completo
 N4a,2,N4,"A referência de verificação é frágil: sem verdade-terreno, verdade-terreno de um só especialista, convergência interna",O11,texto completo
 N4a,2,N4,"A referência de verificação é frágil: sem verdade-terreno, verdade-terreno de um só especialista, convergência interna",O146,texto completo
 N4b,2,N4,Esforço de verificação e retrabalho passa a ser medido (rubrica),O217,texto completo
 N4c,2,N4,Garantia de qualidade com processo opaco permanece problema em aberto,O217,texto completo
-N5a,2,N5,"Saídas plausíveis porém desalinhadas (F1 de 10,1%; cobertura de até 18,5%)",O53,resumo
-N5a,2,N5,"Saídas plausíveis porém desalinhadas (F1 de 10,1%; cobertura de até 18,5%)",O53,resumo
+N5a,2,N5,"Saídas plausíveis porém desalinhadas (medida F1 de 3,4% a 7,9% por conjunto)",O53,texto completo
+N5a,2,N5,"Saídas plausíveis porém desalinhadas (medida F1 de 3,4% a 7,9% por conjunto)",O53,texto completo
 N5b,2,N5,Validade interpretativa e viés (da IA e dos especialistas) pedem mais pesquisa; sem valor preditivo,O251,texto completo
-N5c,2,N5,Risco de confiança excessiva em saídas fluentes,O18,texto completo
-N5c,2,N5,Risco de confiança excessiva em saídas fluentes,O67,texto completo
+N5c,2,N5,Risco de confiança excessiva nas saídas da IA,O18,texto completo
+N5c,2,N5,Risco de confiança excessiva nas saídas da IA,O67,texto completo
 T1,3,N1a+N3a,"[inferência] A síntese humana vira o gargalo: sem capacidade de síntese, a abundância de cenários estreita as escolhas efetivas",,inferência do pesquisador
-T2,3,N4a+N5a,[inferência] Verificação de tipo risco aprova saídas plausíveis em fases de incerteza: dívida de coordenação (10 das 18 dívidas têm só verificação de tipo risco),,inferência do pesquisador
+T2,3,N4a+N5a,[inferência] Verificação de tipo risco aprova saídas plausíveis em fases de incerteza: dívida de coordenação (9 das 15 dívidas têm só verificação de tipo risco),,inferência do pesquisador
 T3,3,N3b+N4b,[inferência] Competências de verificação e contestação viram objeto da própria prospecção de competências da UC,,inferência do pesquisador
 T4,3,N2a+N4c,[inferência] O ganho de esforço pode ser consumido pelo custo de verificar o que não é auditável,,inferência do pesquisador

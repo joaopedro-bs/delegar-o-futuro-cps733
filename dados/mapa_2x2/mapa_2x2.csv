@@ -1,7 +1,7 @@
 id,delegacao,verificacao,base,veredito
 O1,comp,rob,resumo,conforme
 O3,comp,fra,resumo,conforme
-O5,alta,rob,resumo,divida
+O5,comp,rob,texto completo,conforme
 O6,comp,fra,resumo,conforme
 O7,comp,fra,resumo,conforme
 O8,comp,fra,resumo,conforme
@@ -13,8 +13,8 @@ O27,comp,fra,resumo,conforme
 O28,comp,fra,resumo,conforme
 O29,alta,fra,resumo,divida
 O42,comp,rob,texto completo,conforme
-O44,alta,fra,resumo,divida
-O54,comp,fra,resumo,divida
+O44,comp,rob,texto completo,conforme
+O54,comp,fra,texto completo,conforme
 O67,alta,fra,texto completo,divida
 O111,alta,rob,texto completo,divida
 O124,alta,rob,texto completo,divida
@@ -40,8 +40,6 @@ E056,alta,rob,resumo,divida
 E057,comp,fra,resumo,conforme
 E061,comp,fra,resumo,conforme
 E062,alta,rob,resumo,divida
-E063,comp,rob,resumo,conforme
-E074,alta,rob,resumo,conforme
 E094,comp,fra,resumo,conforme
 E095,comp,fra,resumo,conforme
 E096,comp,fra,resumo,conforme
