@@ -231,7 +231,7 @@ nota = (r"Dívida: nível provável acima do teto, ambos referidos ao juízo pri
 plt.rcParams.update({"font.size": 7.5, "hatch.linewidth": .5})
 f, a = plt.subplots(figsize=(7.16, 3.6))
 f.subplots_adjust(0, 0, 1, 1)
-a.set_xlim(0, 200)
+a.set_xlim(-2, 201)
 a.set_ylim(0, 100)
 a.axis("off")
 fundo = dict(fc="white", ec="none", pad=1.6)
