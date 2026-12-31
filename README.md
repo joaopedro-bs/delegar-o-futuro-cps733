@@ -1,6 +1,6 @@
 # Delegar o futuro: dados e código
 
-Material de apoio ao artigo **"Delegar o futuro: matriz e cenários de delegação humano–IA na prospecção tecnológica de competências (horizonte 2035)"**, de João Pedro Barbosa Martins (PESC/COPPE, Universidade Federal do Rio de Janeiro), escrito para a disciplina CPS733, Prospecção Tecnológica.
+Material de apoio ao artigo **"Delegar o futuro: matriz e cenários de delegação humano–IA na prospecção tecnológica de competências (horizonte 2035)"**, de João Pedro Barbosa Martins e Viviane Cunha Farias da Costa (PESC/COPPE, Universidade Federal do Rio de Janeiro), escrito para a disciplina CPS733, Prospecção Tecnológica.
 
 O artigo propõe uma matriz que atribui, a nove fases da prospecção tecnológica, um teto de delegação à IA e um mecanismo de verificação. A matriz é confrontada com 165 obras e complementada por uma *Futures Wheel*, quatro cenários e um AI Delphi com painelistas sintéticos.
 
